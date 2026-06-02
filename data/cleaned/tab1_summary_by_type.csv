@@ -1,0 +1,17 @@
+property_type,building_count,median_eui,median_energy_star_score
+Data Center,4,632.7,89.0
+Supermarket/Grocery Store,39,231.6,65.0
+Hospital (General Medical & Surgical),16,225.3,62.5
+Hotel,73,100.7,55.0
+Medical Office,13,97.5,40.0
+Senior Living Community,50,88.2,44.0
+Financial Office,2,87.1,73.5
+Retail Store,32,79.4,65.0
+Courthouse,3,78.3,60.0
+Residence Hall/Dormitory,18,78.0,69.0
+K-12 School,351,71.8,42.0
+Multifamily Housing,1320,69.1,64.0
+Mixed Use Property,10,63.0,54.5
+Office,304,62.6,74.0
+Worship Facility,7,59.6,21.0
+Wholesale Club/Supercenter,7,55.9,88.0

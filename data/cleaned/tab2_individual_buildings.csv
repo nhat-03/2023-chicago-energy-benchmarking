@@ -1,0 +1,2250 @@
+chicago_building_id,property_type,site_eui,energy_star_score,eui_percentile
+160137,Courthouse,76.2,48.0,33.3
+101762,Courthouse,78.3,68.0,66.7
+250139,Courthouse,83.9,60.0,100.0
+256876,Data Center,139.0,98.0,25.0
+255504,Data Center,504.3,88.0,50.0
+157158,Data Center,761.1,75.0,75.0
+131236,Data Center,965.7,90.0,100.0
+103664,Financial Office,64.9,74.0,50.0
+101729,Financial Office,109.3,73.0,100.0
+102285,Hospital (General Medical & Surgical),143.7,99.0,6.3
+250117,Hospital (General Medical & Surgical),164.3,96.0,12.5
+102283,Hospital (General Medical & Surgical),192.6,88.0,18.8
+250121,Hospital (General Medical & Surgical),197.1,94.0,25.0
+250118,Hospital (General Medical & Surgical),199.0,53.0,31.3
+164922,Hospital (General Medical & Surgical),199.9,88.0,37.5
+103614,Hospital (General Medical & Surgical),213.0,76.0,43.8
+101179,Hospital (General Medical & Surgical),224.9,61.0,50.0
+102532,Hospital (General Medical & Surgical),225.7,68.0,56.3
+101681,Hospital (General Medical & Surgical),227.1,46.0,62.5
+100867,Hospital (General Medical & Surgical),244.2,36.0,68.8
+100433,Hospital (General Medical & Surgical),250.4,46.0,75.0
+100179,Hospital (General Medical & Surgical),264.0,62.0,81.3
+250138,Hospital (General Medical & Surgical),282.8,3.0,87.5
+100372,Hospital (General Medical & Surgical),300.9,63.0,93.8
+103630,Hospital (General Medical & Surgical),307.0,12.0,100.0
+254994,Hotel,44.9,97.0,1.4
+254080,Hotel,52.1,92.0,2.7
+256549,Hotel,55.6,88.0,4.1
+158287,Hotel,55.8,82.0,5.5
+255944,Hotel,59.1,88.0,6.8
+173655,Hotel,63.1,82.0,8.2
+256776,Hotel,63.4,67.0,9.6
+175953,Hotel,70.1,91.0,11.0
+160179,Hotel,75.2,74.0,12.3
+103767,Hotel,77.4,93.0,13.7
+159537,Hotel,77.5,80.0,15.1
+156350,Hotel,78.5,57.0,16.4
+173635,Hotel,78.9,95.0,17.8
+256788,Hotel,81.2,80.0,19.2
+158365,Hotel,81.6,70.0,20.5
+101869,Hotel,82.4,95.0,21.9
+158303,Hotel,84.6,54.0,23.3
+101776,Hotel,85.6,80.0,24.7
+158219,Hotel,87.3,69.0,26.0
+101852,Hotel,89.3,51.0,27.4
+130162,Hotel,90.6,83.0,28.8
+157955,Hotel,91.9,70.0,30.1
+173702,Hotel,92.6,53.0,31.5
+252121,Hotel,93.0,56.0,32.9
+158336,Hotel,93.4,30.0,34.2
+119685,Hotel,94.4,11.0,35.6
+172132,Hotel,95.1,55.0,37.0
+158083,Hotel,95.4,68.0,38.4
+103780,Hotel,96.7,32.0,39.7
+160105,Hotel,96.8,81.0,41.1
+158387,Hotel,98.4,81.0,42.5
+105991,Hotel,99.0,51.0,43.8
+254364,Hotel,99.2,63.0,45.2
+158526,Hotel,99.4,61.0,46.6
+101883,Hotel,100.1,25.0,47.9
+158295,Hotel,100.6,76.0,49.3
+158361,Hotel,100.7,28.0,50.7
+157986,Hotel,100.8,59.0,52.1
+175818,Hotel,101.1,40.0,53.4
+256529,Hotel,101.9,66.0,54.8
+255014,Hotel,103.8,42.0,56.2
+103716,Hotel,103.8,65.0,56.2
+252090,Hotel,104.2,55.0,58.9
+252031,Hotel,104.7,64.0,60.3
+103621,Hotel,106.0,49.0,61.6
+158236,Hotel,106.9,53.0,63.0
+103782,Hotel,107.0,55.0,64.4
+160198,Hotel,109.7,46.0,65.8
+175905,Hotel,110.5,28.0,67.1
+250137,Hotel,110.8,49.0,68.5
+160219,Hotel,112.2,15.0,69.9
+160082,Hotel,114.0,72.0,71.2
+255928,Hotel,115.4,35.0,72.6
+158316,Hotel,117.5,31.0,74.0
+160067,Hotel,117.8,61.0,75.3
+156845,Hotel,117.8,49.0,75.3
+158426,Hotel,122.0,42.0,78.1
+105673,Hotel,126.8,40.0,79.5
+255020,Hotel,127.1,15.0,80.8
+160151,Hotel,131.4,19.0,82.2
+252125,Hotel,133.4,7.0,83.6
+165722,Hotel,133.7,38.0,84.9
+255757,Hotel,134.3,66.0,86.3
+160099,Hotel,136.4,11.0,87.7
+251287,Hotel,138.9,9.0,89.0
+159099,Hotel,140.0,12.0,90.4
+173657,Hotel,143.4,7.0,91.8
+251340,Hotel,145.6,23.0,93.2
+100448,Hotel,147.8,52.0,94.5
+255949,Hotel,157.4,4.0,95.9
+101901,Hotel,170.7,40.0,97.3
+251317,Hotel,187.2,25.0,98.6
+157988,Hotel,194.7,22.0,100.0
+172145,K-12 School,28.3,96.0,0.3
+251616,K-12 School,29.6,97.0,0.6
+256729,K-12 School,33.7,85.0,0.9
+251609,K-12 School,34.1,82.0,1.1
+251794,K-12 School,35.1,82.0,1.4
+166547,K-12 School,36.6,96.0,1.7
+250053,K-12 School,37.4,94.0,2.0
+162318,K-12 School,38.0,93.0,2.3
+251717,K-12 School,38.4,83.0,2.6
+256730,K-12 School,38.5,75.0,2.8
+251365,K-12 School,39.1,82.0,3.1
+251544,K-12 School,40.9,77.0,3.4
+251678,K-12 School,41.2,65.0,3.7
+251639,K-12 School,41.7,73.0,4.0
+251964,K-12 School,42.7,65.0,4.3
+251457,K-12 School,42.9,88.0,4.6
+161901,K-12 School,42.9,50.0,4.6
+256827,K-12 School,43.1,91.0,5.1
+172066,K-12 School,44.1,90.0,5.4
+251508,K-12 School,44.2,78.0,5.7
+251382,K-12 School,44.6,66.0,6.0
+251563,K-12 School,45.1,82.0,6.3
+251479,K-12 School,45.3,82.0,6.6
+251576,K-12 School,45.6,83.0,6.8
+251509,K-12 School,45.7,55.0,7.1
+256746,K-12 School,45.9,81.0,7.4
+251859,K-12 School,46.9,77.0,7.7
+256574,K-12 School,47.2,62.0,8.0
+250055,K-12 School,47.4,89.0,8.3
+172055,K-12 School,48.2,97.0,8.5
+172500,K-12 School,49.0,52.0,8.8
+256745,K-12 School,50.0,72.0,9.1
+251565,K-12 School,50.0,89.0,9.1
+251463,K-12 School,50.3,66.0,9.7
+251486,K-12 School,50.7,81.0,10.0
+251865,K-12 School,50.7,56.0,10.0
+251610,K-12 School,50.8,89.0,10.5
+251500,K-12 School,51.0,48.0,10.8
+166122,K-12 School,51.0,63.0,10.8
+250052,K-12 School,51.1,83.0,11.4
+251786,K-12 School,51.2,68.0,11.7
+251720,K-12 School,51.7,84.0,12.0
+251872,K-12 School,51.7,42.0,12.0
+251677,K-12 School,51.8,60.0,12.5
+251418,K-12 School,52.1,46.0,12.8
+251723,K-12 School,52.5,52.0,13.1
+250046,K-12 School,52.9,58.0,13.4
+257193,K-12 School,53.2,77.0,13.7
+251732,K-12 School,53.3,58.0,14.0
+252023,K-12 School,53.3,75.0,14.0
+251570,K-12 School,53.3,25.0,14.0
+251373,K-12 School,53.6,77.0,14.8
+172053,K-12 School,54.0,94.0,15.1
+251625,K-12 School,54.0,74.0,15.1
+251684,K-12 School,54.4,65.0,15.7
+251727,K-12 School,54.9,74.0,16.0
+251530,K-12 School,54.9,63.0,16.0
+251421,K-12 School,55.0,48.0,16.5
+251783,K-12 School,55.3,90.0,16.8
+251556,K-12 School,55.3,44.0,16.8
+251419,K-12 School,55.5,61.0,17.4
+251708,K-12 School,55.5,64.0,17.4
+251698,K-12 School,55.9,77.0,17.9
+156999,K-12 School,56.0,79.0,18.2
+251691,K-12 School,56.0,71.0,18.2
+251601,K-12 School,56.4,72.0,18.8
+157767,K-12 School,56.4,79.0,18.8
+251631,K-12 School,56.6,37.0,19.4
+251573,K-12 School,56.7,58.0,19.7
+100417,K-12 School,57.0,76.0,19.9
+251686,K-12 School,57.1,57.0,20.2
+251553,K-12 School,57.3,46.0,20.5
+252033,K-12 School,57.5,55.0,20.8
+251650,K-12 School,57.6,75.0,21.1
+161628,K-12 School,57.7,70.0,21.4
+251728,K-12 School,57.7,50.0,21.4
+251613,K-12 School,57.8,45.0,21.9
+208356,K-12 School,58.1,69.0,22.2
+251733,K-12 School,58.3,58.0,22.5
+251433,K-12 School,58.4,66.0,22.8
+251394,K-12 School,58.5,73.0,23.1
+251391,K-12 School,58.9,70.0,23.4
+251871,K-12 School,59.0,53.0,23.6
+254099,K-12 School,59.4,45.0,23.9
+251666,K-12 School,59.5,71.0,24.2
+251489,K-12 School,59.5,56.0,24.2
+251785,K-12 School,59.6,73.0,24.8
+251424,K-12 School,59.6,48.0,24.8
+251657,K-12 School,59.7,55.0,25.4
+173495,K-12 School,59.7,74.0,25.4
+251863,K-12 School,60.1,49.0,25.9
+106236,K-12 School,60.1,52.0,25.9
+251370,K-12 School,60.1,33.0,25.9
+172393,K-12 School,60.1,15.0,25.9
+251617,K-12 School,60.2,61.0,27.1
+251674,K-12 School,60.4,72.0,27.4
+251593,K-12 School,60.4,51.0,27.4
+102363,K-12 School,60.6,73.0,27.9
+173719,K-12 School,61.1,35.0,28.2
+256733,K-12 School,61.4,44.0,28.5
+251445,K-12 School,61.6,40.0,28.8
+251744,K-12 School,61.7,80.0,29.1
+251742,K-12 School,61.8,46.0,29.3
+251731,K-12 School,61.8,59.0,29.3
+251388,K-12 School,61.8,10.0,29.3
+251658,K-12 School,62.0,65.0,30.2
+251505,K-12 School,62.3,58.0,30.5
+251465,K-12 School,62.5,46.0,30.8
+100396,K-12 School,62.8,75.0,31.1
+251870,K-12 School,62.8,59.0,31.1
+251397,K-12 School,63.0,43.0,31.6
+252076,K-12 School,63.1,29.0,31.9
+251736,K-12 School,63.2,73.0,32.2
+168174,K-12 School,63.4,62.0,32.5
+251590,K-12 School,63.5,32.0,32.8
+251624,K-12 School,63.6,30.0,33.0
+167562,K-12 School,63.6,73.0,33.0
+251439,K-12 School,63.7,66.0,33.6
+172703,K-12 School,63.8,76.0,33.9
+251483,K-12 School,63.8,65.0,33.9
+251528,K-12 School,63.9,61.0,34.5
+102365,K-12 School,64.0,66.0,34.8
+251473,K-12 School,64.1,54.0,35.0
+251543,K-12 School,64.1,54.0,35.0
+251652,K-12 School,64.1,55.0,35.0
+251425,K-12 School,64.5,41.0,35.9
+251416,K-12 School,64.7,45.0,36.2
+251702,K-12 School,64.8,64.0,36.5
+251701,K-12 School,65.4,76.0,36.8
+251539,K-12 School,65.8,60.0,37.0
+251584,K-12 School,65.8,38.0,37.0
+251474,K-12 School,66.2,62.0,37.6
+251741,K-12 School,66.4,50.0,37.9
+251395,K-12 School,66.6,63.0,38.2
+251414,K-12 School,66.6,54.0,38.2
+251889,K-12 School,66.7,59.0,38.7
+251499,K-12 School,66.7,61.0,38.7
+100418,K-12 School,66.8,56.0,39.3
+251734,K-12 School,66.8,69.0,39.3
+251697,K-12 School,66.9,72.0,39.9
+251860,K-12 School,66.9,70.0,39.9
+251634,K-12 School,67.0,33.0,40.5
+251627,K-12 School,67.1,38.0,40.7
+251620,K-12 School,67.1,62.0,40.7
+251790,K-12 School,67.2,43.0,41.3
+252021,K-12 School,67.3,70.0,41.6
+251737,K-12 School,67.4,51.0,41.9
+252027,K-12 School,67.4,64.0,41.9
+251475,K-12 School,67.9,83.0,42.5
+251633,K-12 School,68.0,45.0,42.7
+251502,K-12 School,68.1,50.0,43.0
+251669,K-12 School,68.1,45.0,43.0
+251762,K-12 School,68.2,58.0,43.6
+251595,K-12 School,68.3,40.0,43.9
+251541,K-12 School,68.5,55.0,44.2
+251866,K-12 School,69.0,64.0,44.4
+251725,K-12 School,69.0,29.0,44.4
+251451,K-12 School,69.1,34.0,45.0
+251523,K-12 School,69.4,30.0,45.3
+252079,K-12 School,69.6,40.0,45.6
+251714,K-12 School,69.7,39.0,45.9
+251750,K-12 School,69.8,31.0,46.2
+162360,K-12 School,69.8,40.0,46.2
+251911,K-12 School,70.0,5.0,46.7
+251890,K-12 School,70.3,42.0,47.0
+251551,K-12 School,70.4,59.0,47.3
+251667,K-12 School,70.6,62.0,47.6
+251571,K-12 School,70.8,42.0,47.9
+251592,K-12 School,71.1,52.0,48.1
+251719,K-12 School,71.2,33.0,48.4
+251641,K-12 School,71.3,26.0,48.7
+251385,K-12 School,71.3,55.0,48.7
+251513,K-12 School,71.6,37.0,49.3
+251644,K-12 School,71.6,62.0,49.3
+252075,K-12 School,71.6,42.0,49.3
+251431,K-12 School,71.8,4.0,50.1
+101420,K-12 School,71.9,42.0,50.4
+256732,K-12 School,72.0,38.0,50.7
+251572,K-12 School,72.2,29.0,51.0
+251642,K-12 School,72.3,50.0,51.3
+251547,K-12 School,72.5,55.0,51.6
+251501,K-12 School,72.5,36.0,51.6
+100256,K-12 School,72.5,21.0,51.6
+251893,K-12 School,72.8,39.0,52.4
+251898,K-12 School,72.8,22.0,52.4
+251649,K-12 School,73.1,49.0,53.0
+254384,K-12 School,73.4,61.0,53.3
+251721,K-12 School,73.4,29.0,53.3
+251608,K-12 School,73.5,53.0,53.8
+251577,K-12 School,73.8,28.0,54.1
+251680,K-12 School,73.9,51.0,54.4
+173884,K-12 School,74.0,68.0,54.7
+252024,K-12 School,74.0,71.0,54.7
+251555,K-12 School,74.3,19.0,55.3
+251426,K-12 School,74.4,25.0,55.6
+251441,K-12 School,74.6,19.0,55.8
+251376,K-12 School,74.8,54.0,56.1
+251517,K-12 School,74.8,49.0,56.1
+251529,K-12 School,74.9,50.0,56.7
+102331,K-12 School,75.1,19.0,57.0
+251651,K-12 School,75.1,36.0,57.0
+251435,K-12 School,75.4,14.0,57.5
+164460,K-12 School,75.5,55.0,57.8
+251360,K-12 School,75.5,33.0,57.8
+251464,K-12 School,75.5,17.0,57.8
+100332,K-12 School,75.7,52.0,58.7
+251793,K-12 School,75.8,72.0,59.0
+251668,K-12 School,75.8,55.0,59.0
+251704,K-12 School,75.9,22.0,59.5
+256736,K-12 School,75.9,28.0,59.5
+251621,K-12 School,76.3,11.0,60.1
+251716,K-12 School,76.3,46.0,60.1
+251409,K-12 School,76.4,31.0,60.7
+251867,K-12 School,76.4,47.0,60.7
+251884,K-12 School,76.5,39.0,61.3
+251910,K-12 School,76.5,40.0,61.3
+255929,K-12 School,76.7,25.0,61.8
+251724,K-12 School,76.8,38.0,62.1
+251755,K-12 School,76.9,35.0,62.4
+251905,K-12 School,77.2,30.0,62.7
+251518,K-12 School,77.3,24.0,63.0
+251521,K-12 School,77.5,25.0,63.2
+251367,K-12 School,77.9,16.0,63.5
+251619,K-12 School,78.0,27.0,63.8
+251583,K-12 School,78.0,42.0,63.8
+251372,K-12 School,78.1,35.0,64.4
+251623,K-12 School,78.2,11.0,64.7
+250048,K-12 School,78.3,37.0,65.0
+157011,K-12 School,78.4,24.0,65.2
+251511,K-12 School,78.4,30.0,65.2
+251761,K-12 School,78.7,39.0,65.8
+158874,K-12 School,78.9,17.0,66.1
+251700,K-12 School,79.0,47.0,66.4
+251448,K-12 School,79.1,14.0,66.7
+251392,K-12 School,79.2,27.0,67.0
+251586,K-12 School,79.4,50.0,67.2
+251589,K-12 School,79.5,34.0,67.5
+251665,K-12 School,79.6,29.0,67.8
+251542,K-12 School,79.8,47.0,68.1
+251735,K-12 School,79.9,34.0,68.4
+251682,K-12 School,80.1,25.0,68.7
+161305,K-12 School,80.4,17.0,68.9
+251751,K-12 School,81.0,32.0,69.2
+251874,K-12 School,81.0,48.0,69.2
+251567,K-12 School,81.4,46.0,69.8
+256734,K-12 School,81.5,25.0,70.1
+251512,K-12 School,81.6,18.0,70.4
+251603,K-12 School,81.8,38.0,70.7
+251506,K-12 School,81.8,23.0,70.7
+256731,K-12 School,81.9,11.0,71.2
+251712,K-12 School,82.2,37.0,71.5
+251597,K-12 School,82.3,34.0,71.8
+251568,K-12 School,82.6,42.0,72.1
+251408,K-12 School,82.6,30.0,72.1
+251516,K-12 School,82.8,41.0,72.6
+159005,K-12 School,82.8,14.0,72.6
+251531,K-12 School,82.9,29.0,73.2
+251560,K-12 School,83.0,12.0,73.5
+251643,K-12 School,83.1,23.0,73.8
+158841,K-12 School,83.3,56.0,74.1
+251662,K-12 School,83.3,24.0,74.1
+251600,K-12 School,83.3,21.0,74.1
+252025,K-12 School,83.5,46.0,74.9
+251788,K-12 School,83.6,48.0,75.2
+251399,K-12 School,83.8,31.0,75.5
+251739,K-12 School,84.0,19.0,75.8
+251906,K-12 School,84.2,30.0,76.1
+102309,K-12 School,84.2,41.0,76.1
+251745,K-12 School,84.4,48.0,76.6
+251656,K-12 School,84.7,12.0,76.9
+251891,K-12 School,85.8,17.0,77.2
+251526,K-12 School,86.4,45.0,77.5
+251900,K-12 School,86.5,35.0,77.8
+251534,K-12 School,87.8,16.0,78.1
+251574,K-12 School,87.9,22.0,78.3
+251909,K-12 School,88.2,13.0,78.6
+251368,K-12 School,88.7,38.0,78.9
+251887,K-12 School,88.7,31.0,78.9
+251792,K-12 School,88.9,55.0,79.5
+251396,K-12 School,88.9,34.0,79.5
+251693,K-12 School,89.1,15.0,80.1
+251557,K-12 School,90.0,15.0,80.3
+251754,K-12 School,90.2,16.0,80.6
+251598,K-12 School,90.3,20.0,80.9
+250051,K-12 School,90.5,16.0,81.2
+251532,K-12 School,90.6,13.0,81.5
+251456,K-12 School,91.7,25.0,81.8
+101572,K-12 School,91.7,38.0,81.8
+251482,K-12 School,91.8,15.0,82.3
+106819,K-12 School,92.2,23.0,82.6
+100631,K-12 School,92.4,45.0,82.9
+251591,K-12 School,92.5,33.0,83.2
+251585,K-12 School,92.8,25.0,83.5
+251880,K-12 School,93.5,11.0,83.8
+251381,K-12 School,94.0,19.0,84.0
+251363,K-12 School,94.0,33.0,84.0
+252082,K-12 School,94.2,16.0,84.6
+251488,K-12 School,94.4,38.0,84.9
+251908,K-12 School,95.0,34.0,85.2
+161872,K-12 School,95.6,33.0,85.5
+250049,K-12 School,96.0,6.0,85.8
+251676,K-12 School,96.7,19.0,86.0
+251535,K-12 School,96.7,20.0,86.0
+252246,K-12 School,96.9,41.0,86.6
+251533,K-12 School,96.9,16.0,86.6
+251504,K-12 School,97.5,3.0,87.2
+256965,K-12 School,97.5,14.0,87.2
+251434,K-12 School,97.7,23.0,87.7
+250037,K-12 School,98.0,6.0,88.0
+251718,K-12 School,98.0,21.0,88.0
+251873,K-12 School,98.2,11.0,88.6
+251622,K-12 School,98.4,22.0,88.9
+251423,K-12 School,98.5,8.0,89.2
+251546,K-12 School,99.0,25.0,89.5
+251692,K-12 School,99.3,10.0,89.7
+251393,K-12 School,99.4,20.0,90.0
+251604,K-12 School,99.4,24.0,90.0
+251484,K-12 School,100.0,22.0,90.6
+251459,K-12 School,100.3,8.0,90.9
+251904,K-12 School,101.1,4.0,91.2
+162351,K-12 School,102.2,30.0,91.5
+251687,K-12 School,103.7,9.0,91.7
+250038,K-12 School,105.0,16.0,92.0
+251554,K-12 School,105.8,22.0,92.3
+251375,K-12 School,105.9,23.0,92.6
+252077,K-12 School,106.9,7.0,92.9
+251580,K-12 School,106.9,23.0,92.9
+251709,K-12 School,107.2,19.0,93.4
+251420,K-12 School,107.4,8.0,93.7
+251377,K-12 School,108.1,7.0,94.0
+251685,K-12 School,108.3,37.0,94.3
+256964,K-12 School,108.4,7.0,94.6
+251759,K-12 School,109.2,9.0,94.9
+102409,K-12 School,110.3,17.0,95.2
+251715,K-12 School,110.4,4.0,95.4
+251858,K-12 School,111.3,30.0,95.7
+252078,K-12 School,112.6,11.0,96.0
+251404,K-12 School,112.7,18.0,96.3
+251490,K-12 School,116.6,16.0,96.6
+251757,K-12 School,116.8,15.0,96.9
+251362,K-12 School,116.9,7.0,97.2
+250040,K-12 School,117.2,6.0,97.4
+100533,K-12 School,121.1,6.0,97.7
+251696,K-12 School,121.8,5.0,98.0
+251478,K-12 School,122.1,4.0,98.3
+251561,K-12 School,122.5,3.0,98.6
+251520,K-12 School,123.7,8.0,98.9
+251699,K-12 School,125.5,7.0,99.1
+251746,K-12 School,129.9,3.0,99.4
+251407,K-12 School,131.1,8.0,99.7
+256966,K-12 School,141.2,3.0,100.0
+255921,Medical Office,73.1,40.0,7.7
+102286,Medical Office,77.1,88.0,15.4
+164777,Medical Office,79.0,21.0,23.1
+156693,Medical Office,82.5,42.0,30.8
+121102,Medical Office,89.0,51.0,38.5
+164787,Medical Office,94.8,15.0,46.2
+254385,Medical Office,97.5,73.0,53.8
+103684,Medical Office,98.4,36.0,61.5
+252240,Medical Office,104.8,98.0,69.2
+102125,Medical Office,133.1,68.0,76.9
+251958,Medical Office,134.5,13.0,84.6
+136487,Medical Office,159.4,24.0,92.3
+256898,Medical Office,203.0,19.0,100.0
+257153,Mixed Use Property,42.9,90.0,10.0
+103661,Mixed Use Property,48.0,58.0,20.0
+244099,Mixed Use Property,57.7,43.0,30.0
+101757,Mixed Use Property,58.3,74.0,40.0
+251214,Mixed Use Property,59.5,74.0,50.0
+255946,Mixed Use Property,66.4,70.0,60.0
+100429,Mixed Use Property,71.2,24.0,70.0
+241042,Mixed Use Property,95.8,51.0,80.0
+250122,Mixed Use Property,210.0,44.0,90.0
+121059,Mixed Use Property,213.2,31.0,100.0
+231271,Multifamily Housing,17.0,96.0,0.1
+113509,Multifamily Housing,25.6,90.0,0.2
+255190,Multifamily Housing,28.2,95.0,0.2
+230101,Multifamily Housing,29.0,96.0,0.3
+129652,Multifamily Housing,29.3,98.0,0.4
+173774,Multifamily Housing,29.4,94.0,0.5
+253994,Multifamily Housing,29.6,98.0,0.5
+254096,Multifamily Housing,29.6,98.0,0.5
+175172,Multifamily Housing,30.2,90.0,0.7
+175244,Multifamily Housing,30.3,96.0,0.8
+253946,Multifamily Housing,30.3,98.0,0.8
+256558,Multifamily Housing,30.4,86.0,0.9
+159897,Multifamily Housing,30.7,98.0,1.0
+256784,Multifamily Housing,31.2,94.0,1.1
+256634,Multifamily Housing,31.9,96.0,1.1
+256553,Multifamily Housing,32.4,85.0,1.2
+256999,Multifamily Housing,32.9,88.0,1.3
+251259,Multifamily Housing,33.1,82.0,1.4
+111976,Multifamily Housing,33.6,88.0,1.4
+235438,Multifamily Housing,33.7,79.0,1.5
+112530,Multifamily Housing,34.4,93.0,1.6
+256557,Multifamily Housing,34.4,86.0,1.6
+130758,Multifamily Housing,35.0,67.0,1.7
+175579,Multifamily Housing,35.2,97.0,1.8
+160026,Multifamily Housing,35.3,84.0,1.9
+151257,Multifamily Housing,35.3,97.0,1.9
+137657,Multifamily Housing,35.3,98.0,1.9
+244809,Multifamily Housing,35.5,85.0,2.1
+239540,Multifamily Housing,35.5,91.0,2.1
+112699,Multifamily Housing,35.8,92.0,2.3
+251265,Multifamily Housing,36.0,78.0,2.3
+254037,Multifamily Housing,36.4,92.0,2.4
+255943,Multifamily Housing,36.6,84.0,2.5
+102032,Multifamily Housing,36.6,84.0,2.5
+175263,Multifamily Housing,36.8,79.0,2.7
+173494,Multifamily Housing,37.1,80.0,2.7
+255935,Multifamily Housing,37.2,98.0,2.8
+159812,Multifamily Housing,37.2,54.0,2.8
+160336,Multifamily Housing,37.3,74.0,3.0
+253962,Multifamily Housing,37.4,98.0,3.0
+254074,Multifamily Housing,37.7,61.0,3.1
+104879,Multifamily Housing,37.7,78.0,3.1
+239096,Multifamily Housing,37.8,81.0,3.3
+260135,Multifamily Housing,37.8,94.0,3.3
+254351,Multifamily Housing,37.9,85.0,3.4
+141524,Multifamily Housing,38.0,98.0,3.5
+160368,Multifamily Housing,38.1,97.0,3.6
+173615,Multifamily Housing,38.2,92.0,3.6
+242643,Multifamily Housing,38.4,98.0,3.7
+172276,Multifamily Housing,38.6,97.0,3.8
+256780,Multifamily Housing,38.8,98.0,3.9
+254035,Multifamily Housing,38.8,94.0,3.9
+159567,Multifamily Housing,38.8,68.0,3.9
+174247,Multifamily Housing,39.0,98.0,4.1
+255934,Multifamily Housing,39.4,94.0,4.2
+142943,Multifamily Housing,39.4,97.0,4.2
+113487,Multifamily Housing,39.5,89.0,4.3
+117348,Multifamily Housing,39.6,90.0,4.4
+242264,Multifamily Housing,39.6,60.0,4.4
+160330,Multifamily Housing,39.8,72.0,4.5
+105739,Multifamily Housing,39.9,98.0,4.6
+256668,Multifamily Housing,39.9,93.0,4.6
+242586,Multifamily Housing,40.0,97.0,4.8
+257044,Multifamily Housing,40.1,100.0,4.8
+256548,Multifamily Housing,40.2,84.0,4.9
+241533,Multifamily Housing,40.3,74.0,5.0
+160444,Multifamily Housing,40.5,90.0,5.1
+254151,Multifamily Housing,40.6,78.0,5.2
+256808,Multifamily Housing,40.8,83.0,5.2
+252066,Multifamily Housing,40.9,69.0,5.3
+256559,Multifamily Housing,41.1,74.0,5.4
+175735,Multifamily Housing,41.1,92.0,5.4
+172607,Multifamily Housing,41.1,97.0,5.4
+100346,Multifamily Housing,41.1,98.0,5.4
+254327,Multifamily Housing,41.2,96.0,5.7
+256667,Multifamily Housing,41.3,96.0,5.8
+256829,Multifamily Housing,41.4,95.0,5.8
+160445,Multifamily Housing,41.4,65.0,5.8
+115942,Multifamily Housing,41.6,82.0,6.0
+256818,Multifamily Housing,41.6,92.0,6.0
+174498,Multifamily Housing,41.7,92.0,6.1
+251235,Multifamily Housing,41.7,61.0,6.1
+129245,Multifamily Housing,41.8,91.0,6.3
+101691,Multifamily Housing,41.9,94.0,6.4
+113158,Multifamily Housing,41.9,88.0,6.4
+255957,Multifamily Housing,41.9,86.0,6.4
+256554,Multifamily Housing,42.1,55.0,6.6
+172380,Multifamily Housing,42.2,97.0,6.7
+177315,Multifamily Housing,42.2,82.0,6.7
+237384,Multifamily Housing,42.3,71.0,6.8
+113452,Multifamily Housing,42.5,93.0,6.9
+104100,Multifamily Housing,42.6,63.0,7.0
+152378,Multifamily Housing,42.6,85.0,7.0
+251883,Multifamily Housing,42.7,75.0,7.1
+175400,Multifamily Housing,42.7,80.0,7.1
+243247,Multifamily Housing,42.8,49.0,7.3
+256561,Multifamily Housing,42.8,96.0,7.3
+254034,Multifamily Housing,42.8,94.0,7.3
+254349,Multifamily Housing,42.9,38.0,7.5
+229016,Multifamily Housing,43.0,55.0,7.6
+255947,Multifamily Housing,43.0,68.0,7.6
+256815,Multifamily Housing,43.1,47.0,7.7
+256789,Multifamily Housing,43.1,46.0,7.7
+116336,Multifamily Housing,43.2,58.0,7.9
+173763,Multifamily Housing,43.4,90.0,8.0
+236382,Multifamily Housing,43.5,98.0,8.0
+102091,Multifamily Housing,43.6,90.0,8.1
+175745,Multifamily Housing,43.7,55.0,8.2
+160379,Multifamily Housing,43.7,81.0,8.2
+173835,Multifamily Housing,43.8,56.0,8.3
+255927,Multifamily Housing,43.8,98.0,8.3
+242732,Multifamily Housing,43.9,91.0,8.5
+173592,Multifamily Housing,43.9,97.0,8.5
+116171,Multifamily Housing,43.9,64.0,8.5
+113086,Multifamily Housing,43.9,93.0,8.5
+159091,Multifamily Housing,43.9,40.0,8.5
+175888,Multifamily Housing,44.3,89.0,8.9
+232398,Multifamily Housing,44.3,68.0,8.9
+104836,Multifamily Housing,44.3,96.0,8.9
+132594,Multifamily Housing,44.3,96.0,8.9
+238747,Multifamily Housing,44.3,77.0,8.9
+105615,Multifamily Housing,44.4,83.0,9.2
+256679,Multifamily Housing,44.5,91.0,9.3
+103871,Multifamily Housing,44.6,95.0,9.4
+115860,Multifamily Housing,44.6,98.0,9.4
+104206,Multifamily Housing,44.7,78.0,9.5
+254060,Multifamily Housing,44.7,96.0,9.5
+254045,Multifamily Housing,44.8,98.0,9.7
+140570,Multifamily Housing,44.9,89.0,9.8
+160349,Multifamily Housing,45.0,90.0,9.8
+173812,Multifamily Housing,45.2,96.0,9.9
+257001,Multifamily Housing,45.2,96.0,9.9
+254095,Multifamily Housing,45.4,96.0,10.1
+253983,Multifamily Housing,45.5,87.0,10.2
+160425,Multifamily Housing,45.5,83.0,10.2
+253991,Multifamily Housing,45.6,80.0,10.3
+255026,Multifamily Housing,45.6,72.0,10.3
+244760,Multifamily Housing,45.6,85.0,10.3
+252251,Multifamily Housing,45.8,81.0,10.5
+256680,Multifamily Housing,45.8,95.0,10.5
+160293,Multifamily Housing,45.8,86.0,10.5
+105011,Multifamily Housing,45.8,74.0,10.5
+105006,Multifamily Housing,45.9,88.0,10.8
+256669,Multifamily Housing,45.9,94.0,10.8
+160266,Multifamily Housing,46.1,90.0,11.0
+254997,Multifamily Housing,46.3,88.0,11.1
+234084,Multifamily Housing,46.3,94.0,11.1
+175198,Multifamily Housing,46.3,40.0,11.1
+256954,Multifamily Housing,46.3,86.0,11.1
+174321,Multifamily Housing,46.3,44.0,11.1
+256660,Multifamily Housing,46.4,91.0,11.4
+256874,Multifamily Housing,46.4,87.0,11.4
+113670,Multifamily Housing,46.4,96.0,11.4
+158640,Multifamily Housing,46.4,89.0,11.4
+260037,Multifamily Housing,46.5,96.0,11.7
+113540,Multifamily Housing,46.5,61.0,11.7
+250078,Multifamily Housing,46.5,93.0,11.7
+111724,Multifamily Housing,46.6,84.0,12.0
+175889,Multifamily Housing,46.6,50.0,12.0
+253958,Multifamily Housing,46.7,94.0,12.1
+252071,Multifamily Housing,46.8,89.0,12.2
+175887,Multifamily Housing,46.8,94.0,12.2
+159315,Multifamily Housing,46.9,64.0,12.3
+114191,Multifamily Housing,46.9,98.0,12.3
+255956,Multifamily Housing,47.0,73.0,12.5
+254025,Multifamily Housing,47.0,81.0,12.5
+254072,Multifamily Housing,47.1,87.0,12.7
+160244,Multifamily Housing,47.1,96.0,12.7
+146962,Multifamily Housing,47.1,78.0,12.7
+135080,Multifamily Housing,47.2,59.0,12.9
+256677,Multifamily Housing,47.2,80.0,12.9
+159534,Multifamily Housing,47.3,89.0,13.0
+252256,Multifamily Housing,47.3,92.0,13.0
+254113,Multifamily Housing,47.4,47.0,13.2
+240518,Multifamily Housing,47.5,94.0,13.3
+160319,Multifamily Housing,47.6,77.0,13.3
+104285,Multifamily Housing,47.6,90.0,13.3
+141321,Multifamily Housing,47.6,92.0,13.3
+253969,Multifamily Housing,47.8,91.0,13.6
+256530,Multifamily Housing,47.9,91.0,13.6
+254536,Multifamily Housing,48.0,52.0,13.7
+134982,Multifamily Housing,48.0,97.0,13.7
+160454,Multifamily Housing,48.0,49.0,13.7
+147625,Multifamily Housing,48.1,95.0,13.9
+255953,Multifamily Housing,48.1,73.0,13.9
+254115,Multifamily Housing,48.3,95.0,14.1
+250073,Multifamily Housing,48.3,69.0,14.1
+100211,Multifamily Housing,48.3,90.0,14.1
+253992,Multifamily Housing,48.4,81.0,14.3
+113026,Multifamily Housing,48.5,77.0,14.4
+175740,Multifamily Housing,48.5,79.0,14.4
+173712,Multifamily Housing,48.5,98.0,14.4
+252318,Multifamily Housing,48.7,94.0,14.6
+256542,Multifamily Housing,48.7,85.0,14.6
+256541,Multifamily Housing,48.7,93.0,14.6
+254054,Multifamily Housing,48.8,62.0,14.8
+175454,Multifamily Housing,48.9,90.0,14.9
+102029,Multifamily Housing,48.9,50.0,14.9
+253959,Multifamily Housing,49.0,86.0,15.1
+239739,Multifamily Housing,49.0,45.0,15.1
+255022,Multifamily Housing,49.1,66.0,15.2
+172529,Multifamily Housing,49.1,88.0,15.2
+175986,Multifamily Housing,49.2,98.0,15.4
+160399,Multifamily Housing,49.2,96.0,15.4
+253973,Multifamily Housing,49.2,88.0,15.4
+252088,Multifamily Housing,49.2,98.0,15.4
+173863,Multifamily Housing,49.4,76.0,15.7
+173769,Multifamily Housing,49.4,89.0,15.7
+256769,Multifamily Housing,49.4,73.0,15.7
+175693,Multifamily Housing,49.6,92.0,15.9
+172771,Multifamily Housing,49.6,68.0,15.9
+134280,Multifamily Housing,49.6,83.0,15.9
+159156,Multifamily Housing,49.7,73.0,16.1
+142710,Multifamily Housing,49.7,97.0,16.1
+254512,Multifamily Housing,49.7,87.0,16.1
+254371,Multifamily Housing,49.8,98.0,16.4
+252094,Multifamily Housing,49.8,17.0,16.4
+101724,Multifamily Housing,49.9,74.0,16.5
+256890,Multifamily Housing,50.0,86.0,16.6
+257043,Multifamily Housing,50.0,87.0,16.6
+105858,Multifamily Housing,50.0,93.0,16.6
+158420,Multifamily Housing,50.3,80.0,16.8
+101471,Multifamily Housing,50.3,77.0,16.8
+160427,Multifamily Housing,50.4,97.0,17.0
+173927,Multifamily Housing,50.4,77.0,17.0
+252284,Multifamily Housing,50.4,88.0,17.0
+255165,Multifamily Housing,50.5,74.0,17.2
+242633,Multifamily Housing,50.6,94.0,17.3
+242638,Multifamily Housing,50.6,90.0,17.3
+133957,Multifamily Housing,50.6,90.0,17.3
+240284,Multifamily Housing,50.7,33.0,17.5
+240429,Multifamily Housing,50.7,43.0,17.5
+254535,Multifamily Housing,50.8,90.0,17.7
+227696,Multifamily Housing,50.8,97.0,17.7
+251256,Multifamily Housing,50.8,55.0,17.7
+256671,Multifamily Housing,50.8,88.0,17.7
+105484,Multifamily Housing,51.0,59.0,18.0
+100320,Multifamily Housing,51.0,92.0,18.0
+113621,Multifamily Housing,51.0,91.0,18.0
+113414,Multifamily Housing,51.1,98.0,18.2
+256894,Multifamily Housing,51.2,79.0,18.3
+238910,Multifamily Housing,51.2,53.0,18.3
+240540,Multifamily Housing,51.2,61.0,18.3
+173687,Multifamily Housing,51.3,88.0,18.5
+176015,Multifamily Housing,51.4,90.0,18.6
+256673,Multifamily Housing,51.4,89.0,18.6
+175725,Multifamily Housing,51.6,94.0,18.7
+253956,Multifamily Housing,51.6,91.0,18.7
+160381,Multifamily Housing,51.6,74.0,18.7
+157100,Multifamily Housing,51.6,89.0,18.7
+256885,Multifamily Housing,51.7,70.0,19.0
+109891,Multifamily Housing,51.7,95.0,19.0
+103314,Multifamily Housing,51.7,47.0,19.0
+251238,Multifamily Housing,51.8,96.0,19.2
+137212,Multifamily Housing,51.9,96.0,19.3
+174203,Multifamily Housing,51.9,47.0,19.3
+256674,Multifamily Housing,51.9,64.0,19.3
+160343,Multifamily Housing,52.0,91.0,19.5
+116418,Multifamily Housing,52.0,90.0,19.5
+251247,Multifamily Housing,52.0,87.0,19.5
+256676,Multifamily Housing,52.1,94.0,19.8
+254055,Multifamily Housing,52.1,89.0,19.8
+175258,Multifamily Housing,52.1,85.0,19.8
+252311,Multifamily Housing,52.1,89.0,19.8
+255954,Multifamily Housing,52.2,84.0,20.1
+175813,Multifamily Housing,52.3,88.0,20.2
+114817,Multifamily Housing,52.3,26.0,20.2
+256779,Multifamily Housing,52.3,70.0,20.2
+256802,Multifamily Housing,52.4,88.0,20.4
+256817,Multifamily Housing,52.4,79.0,20.4
+256489,Multifamily Housing,52.6,61.0,20.5
+114198,Multifamily Housing,52.6,59.0,20.5
+234740,Multifamily Housing,52.6,61.0,20.5
+251767,Multifamily Housing,52.6,93.0,20.5
+254377,Multifamily Housing,52.6,49.0,20.5
+101030,Multifamily Housing,52.6,74.0,20.5
+102745,Multifamily Housing,52.7,76.0,21.0
+254049,Multifamily Housing,52.7,78.0,21.0
+256501,Multifamily Housing,52.7,98.0,21.0
+241892,Multifamily Housing,52.8,95.0,21.2
+101343,Multifamily Housing,52.8,92.0,21.2
+254514,Multifamily Housing,52.8,93.0,21.2
+105078,Multifamily Housing,52.9,85.0,21.4
+235008,Multifamily Housing,53.0,63.0,21.5
+244817,Multifamily Housing,53.0,54.0,21.5
+171886,Multifamily Housing,53.0,83.0,21.5
+254153,Multifamily Housing,53.0,82.0,21.5
+175825,Multifamily Housing,53.1,48.0,21.8
+244447,Multifamily Housing,53.1,92.0,21.8
+242188,Multifamily Housing,53.1,97.0,21.8
+116122,Multifamily Housing,53.1,83.0,21.8
+251255,Multifamily Housing,53.2,78.0,22.1
+157152,Multifamily Housing,53.2,97.0,22.1
+175959,Multifamily Housing,53.2,82.0,22.1
+142759,Multifamily Housing,53.3,29.0,22.3
+237722,Multifamily Housing,53.3,94.0,22.3
+158654,Multifamily Housing,53.3,98.0,22.3
+256892,Multifamily Housing,53.3,79.0,22.3
+255027,Multifamily Housing,53.4,79.0,22.7
+244200,Multifamily Housing,53.6,58.0,22.7
+111553,Multifamily Housing,53.6,70.0,22.7
+135179,Multifamily Housing,53.6,84.0,22.7
+253963,Multifamily Housing,53.6,93.0,22.7
+159415,Multifamily Housing,53.6,74.0,22.7
+244523,Multifamily Housing,53.6,78.0,22.7
+251216,Multifamily Housing,53.7,97.0,23.2
+257182,Multifamily Housing,53.7,95.0,23.2
+103317,Multifamily Housing,53.8,91.0,23.3
+253968,Multifamily Housing,53.8,29.0,23.3
+175507,Multifamily Housing,53.9,87.0,23.5
+111466,Multifamily Housing,53.9,91.0,23.5
+254995,Multifamily Housing,53.9,71.0,23.5
+251250,Multifamily Housing,54.1,53.0,23.7
+252035,Multifamily Housing,54.1,17.0,23.7
+159416,Multifamily Housing,54.1,49.0,23.7
+256543,Multifamily Housing,54.1,93.0,23.7
+174260,Multifamily Housing,54.2,73.0,24.0
+256879,Multifamily Housing,54.3,91.0,24.1
+151285,Multifamily Housing,54.6,73.0,24.2
+175470,Multifamily Housing,54.6,81.0,24.2
+175539,Multifamily Housing,54.6,93.0,24.2
+103849,Multifamily Housing,54.6,81.0,24.2
+255936,Multifamily Housing,54.6,88.0,24.2
+116144,Multifamily Housing,54.7,84.0,24.5
+256544,Multifamily Housing,54.9,71.0,24.6
+256569,Multifamily Housing,54.9,57.0,24.6
+251260,Multifamily Housing,54.9,76.0,24.6
+140794,Multifamily Housing,54.9,81.0,24.6
+252080,Multifamily Housing,55.0,82.0,24.9
+254539,Multifamily Housing,55.0,93.0,24.9
+241915,Multifamily Housing,55.1,91.0,25.1
+241133,Multifamily Housing,55.2,76.0,25.2
+106000,Multifamily Housing,55.2,90.0,25.2
+117005,Multifamily Housing,55.2,96.0,25.2
+173646,Multifamily Housing,55.2,79.0,25.2
+160284,Multifamily Housing,55.3,86.0,25.5
+257046,Multifamily Housing,55.3,98.0,25.5
+172759,Multifamily Housing,55.4,80.0,25.6
+253982,Multifamily Housing,55.5,69.0,25.7
+160321,Multifamily Housing,55.6,76.0,25.8
+257024,Multifamily Housing,55.6,65.0,25.8
+254023,Multifamily Housing,55.7,82.0,25.9
+244593,Multifamily Housing,55.7,45.0,25.9
+159738,Multifamily Housing,55.7,62.0,25.9
+174306,Multifamily Housing,55.7,34.0,25.9
+250098,Multifamily Housing,55.8,94.0,26.2
+254065,Multifamily Housing,55.8,81.0,26.2
+238957,Multifamily Housing,55.8,87.0,26.2
+160455,Multifamily Housing,55.9,95.0,26.4
+251234,Multifamily Housing,56.0,59.0,26.5
+243773,Multifamily Housing,56.0,87.0,26.5
+256893,Multifamily Housing,56.1,83.0,26.7
+160070,Multifamily Housing,56.2,88.0,26.7
+106221,Multifamily Housing,56.2,96.0,26.7
+175281,Multifamily Housing,56.2,85.0,26.7
+255940,Multifamily Housing,56.2,86.0,26.7
+238712,Multifamily Housing,56.3,43.0,27.0
+244931,Multifamily Housing,56.3,97.0,27.0
+254409,Multifamily Housing,56.3,71.0,27.0
+104226,Multifamily Housing,56.4,98.0,27.3
+236480,Multifamily Housing,56.5,21.0,27.3
+113598,Multifamily Housing,56.5,74.0,27.3
+159250,Multifamily Housing,56.6,67.0,27.5
+254046,Multifamily Housing,56.7,76.0,27.6
+159810,Multifamily Housing,56.7,92.0,27.6
+239078,Multifamily Housing,56.8,50.0,27.7
+117313,Multifamily Housing,56.8,98.0,27.7
+234566,Multifamily Housing,56.8,63.0,27.7
+171880,Multifamily Housing,56.9,71.0,28.0
+256616,Multifamily Housing,56.9,80.0,28.0
+251242,Multifamily Housing,57.0,91.0,28.1
+252258,Multifamily Housing,57.0,81.0,28.1
+161131,Multifamily Housing,57.0,33.0,28.1
+175431,Multifamily Housing,57.1,73.0,28.3
+159735,Multifamily Housing,57.1,77.0,28.3
+242238,Multifamily Housing,57.1,96.0,28.3
+260104,Multifamily Housing,57.2,86.0,28.6
+256675,Multifamily Housing,57.2,84.0,28.6
+252249,Multifamily Housing,57.2,68.0,28.6
+148480,Multifamily Housing,57.3,68.0,28.8
+171887,Multifamily Housing,57.3,87.0,28.8
+111000,Multifamily Housing,57.4,68.0,28.9
+254008,Multifamily Housing,57.4,90.0,28.9
+160264,Multifamily Housing,57.4,73.0,28.9
+159652,Multifamily Housing,57.4,95.0,28.9
+114789,Multifamily Housing,57.4,93.0,28.9
+241873,Multifamily Housing,57.4,70.0,28.9
+172762,Multifamily Housing,57.5,63.0,29.4
+113573,Multifamily Housing,57.5,96.0,29.4
+172167,Multifamily Housing,57.5,74.0,29.4
+146828,Multifamily Housing,57.5,80.0,29.4
+103655,Multifamily Housing,57.6,97.0,29.7
+101226,Multifamily Housing,57.6,84.0,29.7
+175898,Multifamily Housing,57.6,82.0,29.7
+158061,Multifamily Housing,57.6,89.0,29.7
+236816,Multifamily Housing,57.7,92.0,30.0
+251243,Multifamily Housing,57.7,88.0,30.0
+172406,Multifamily Housing,57.7,91.0,30.0
+116810,Multifamily Housing,57.7,82.0,30.0
+239016,Multifamily Housing,57.8,59.0,30.3
+235970,Multifamily Housing,57.8,62.0,30.3
+233591,Multifamily Housing,57.8,80.0,30.3
+174164,Multifamily Housing,57.8,44.0,30.3
+102397,Multifamily Housing,57.8,74.0,30.3
+102809,Multifamily Housing,57.9,83.0,30.7
+254317,Multifamily Housing,57.9,67.0,30.7
+251314,Multifamily Housing,57.9,89.0,30.7
+241767,Multifamily Housing,58.2,25.0,30.9
+252309,Multifamily Housing,58.2,83.0,30.9
+256560,Multifamily Housing,58.2,85.0,30.9
+116966,Multifamily Housing,58.3,88.0,31.1
+238266,Multifamily Housing,58.3,14.0,31.1
+251244,Multifamily Housing,58.4,90.0,31.3
+256607,Multifamily Housing,58.4,67.0,31.3
+175371,Multifamily Housing,58.4,74.0,31.3
+137104,Multifamily Housing,58.4,75.0,31.3
+254053,Multifamily Housing,58.5,60.0,31.6
+159799,Multifamily Housing,58.6,81.0,31.7
+173757,Multifamily Housing,58.6,83.0,31.7
+260029,Multifamily Housing,58.7,90.0,31.8
+257033,Multifamily Housing,58.8,97.0,31.9
+172256,Multifamily Housing,58.8,90.0,31.9
+240338,Multifamily Housing,58.8,85.0,31.9
+156696,Multifamily Housing,58.8,78.0,31.9
+254975,Multifamily Housing,58.9,66.0,32.2
+158867,Multifamily Housing,58.9,84.0,32.2
+120343,Multifamily Housing,58.9,85.0,32.2
+147516,Multifamily Housing,59.0,81.0,32.4
+254063,Multifamily Housing,59.0,29.0,32.4
+243929,Multifamily Housing,59.1,18.0,32.6
+256538,Multifamily Housing,59.2,78.0,32.7
+250090,Multifamily Housing,59.2,91.0,32.7
+254513,Multifamily Housing,59.3,59.0,32.8
+137211,Multifamily Housing,59.4,88.0,32.9
+256081,Multifamily Housing,59.5,76.0,33.0
+134516,Multifamily Housing,59.5,40.0,33.0
+158739,Multifamily Housing,59.5,36.0,33.0
+159524,Multifamily Housing,59.6,31.0,33.2
+117067,Multifamily Housing,59.6,94.0,33.2
+240956,Multifamily Housing,59.7,51.0,33.3
+104710,Multifamily Housing,59.7,50.0,33.3
+156868,Multifamily Housing,59.8,60.0,33.5
+239042,Multifamily Housing,59.8,62.0,33.5
+255015,Multifamily Housing,59.9,57.0,33.6
+250105,Multifamily Housing,60.0,85.0,33.7
+252279,Multifamily Housing,60.0,94.0,33.7
+251289,Multifamily Housing,60.0,57.0,33.7
+255009,Multifamily Housing,60.0,56.0,33.7
+256536,Multifamily Housing,60.1,52.0,34.0
+251944,Multifamily Housing,60.1,18.0,34.0
+254066,Multifamily Housing,60.2,79.0,34.2
+128321,Multifamily Housing,60.3,90.0,34.2
+111452,Multifamily Housing,60.4,85.0,34.3
+160375,Multifamily Housing,60.4,61.0,34.3
+101793,Multifamily Housing,60.5,30.0,34.5
+160299,Multifamily Housing,60.5,29.0,34.5
+157320,Multifamily Housing,60.5,45.0,34.5
+236366,Multifamily Housing,60.5,86.0,34.5
+244534,Multifamily Housing,60.6,78.0,34.8
+231297,Multifamily Housing,60.6,71.0,34.8
+160355,Multifamily Housing,60.6,67.0,34.8
+251269,Multifamily Housing,60.6,72.0,34.8
+105695,Multifamily Housing,60.7,61.0,35.1
+113668,Multifamily Housing,60.8,87.0,35.2
+252265,Multifamily Housing,60.8,89.0,35.2
+158433,Multifamily Housing,60.8,83.0,35.2
+252270,Multifamily Housing,60.9,65.0,35.4
+156854,Multifamily Housing,60.9,48.0,35.4
+112437,Multifamily Housing,60.9,93.0,35.4
+256727,Multifamily Housing,61.0,65.0,35.6
+175472,Multifamily Housing,61.0,68.0,35.6
+236031,Multifamily Housing,61.1,81.0,35.8
+250171,Multifamily Housing,61.2,32.0,35.8
+175580,Multifamily Housing,61.2,73.0,35.8
+254567,Multifamily Housing,61.2,50.0,35.8
+253954,Multifamily Housing,61.2,92.0,35.8
+112762,Multifamily Housing,61.2,72.0,35.8
+242537,Multifamily Housing,61.2,94.0,35.8
+243636,Multifamily Housing,61.4,81.0,36.3
+256956,Multifamily Housing,61.4,6.0,36.3
+101217,Multifamily Housing,61.4,98.0,36.3
+106014,Multifamily Housing,61.5,89.0,36.5
+157971,Multifamily Housing,61.5,56.0,36.5
+165812,Multifamily Housing,61.6,61.0,36.7
+251763,Multifamily Housing,61.7,81.0,36.7
+105619,Multifamily Housing,61.7,69.0,36.7
+252301,Multifamily Housing,61.7,73.0,36.7
+255942,Multifamily Housing,61.9,67.0,37.0
+118998,Multifamily Housing,62.0,73.0,37.0
+112078,Multifamily Housing,62.0,95.0,37.0
+172812,Multifamily Housing,62.1,91.0,37.2
+172289,Multifamily Housing,62.1,59.0,37.2
+173908,Multifamily Housing,62.1,94.0,37.2
+113335,Multifamily Housing,62.2,75.0,37.4
+251764,Multifamily Housing,62.2,81.0,37.4
+160363,Multifamily Housing,62.2,49.0,37.4
+251253,Multifamily Housing,62.3,73.0,37.7
+239946,Multifamily Housing,62.4,63.0,37.7
+173683,Multifamily Housing,62.4,50.0,37.7
+256880,Multifamily Housing,62.4,77.0,37.7
+254329,Multifamily Housing,62.5,61.0,38.0
+160283,Multifamily Housing,62.5,53.0,38.0
+256831,Multifamily Housing,62.5,68.0,38.0
+250080,Multifamily Housing,62.6,90.0,38.2
+111633,Multifamily Housing,62.6,85.0,38.2
+175542,Multifamily Housing,62.6,86.0,38.2
+254357,Multifamily Housing,62.6,70.0,38.2
+113677,Multifamily Housing,62.6,20.0,38.2
+116752,Multifamily Housing,62.6,38.0,38.2
+231486,Multifamily Housing,62.7,42.0,38.6
+159533,Multifamily Housing,62.8,70.0,38.7
+260060,Multifamily Housing,62.9,86.0,38.8
+174200,Multifamily Housing,62.9,48.0,38.8
+244426,Multifamily Housing,62.9,71.0,38.8
+116559,Multifamily Housing,63.0,84.0,39.0
+244360,Multifamily Housing,63.0,89.0,39.0
+174323,Multifamily Housing,63.1,80.0,39.2
+173870,Multifamily Housing,63.1,92.0,39.2
+175747,Multifamily Housing,63.2,67.0,39.3
+253955,Multifamily Housing,63.2,88.0,39.3
+173961,Multifamily Housing,63.2,54.0,39.3
+106052,Multifamily Housing,63.2,95.0,39.3
+256761,Multifamily Housing,63.3,59.0,39.6
+252018,Multifamily Housing,63.4,87.0,39.7
+240299,Multifamily Housing,63.4,11.0,39.7
+173492,Multifamily Housing,63.4,85.0,39.7
+244311,Multifamily Housing,63.5,89.0,39.9
+117390,Multifamily Housing,63.5,80.0,39.9
+240959,Multifamily Housing,63.5,34.0,39.9
+175294,Multifamily Housing,63.6,73.0,40.2
+159655,Multifamily Housing,63.6,97.0,40.2
+255092,Multifamily Housing,63.7,79.0,40.3
+254564,Multifamily Housing,63.7,56.0,40.3
+242655,Multifamily Housing,63.7,43.0,40.3
+160373,Multifamily Housing,63.7,64.0,40.3
+252288,Multifamily Housing,63.7,94.0,40.3
+244282,Multifamily Housing,63.8,36.0,40.7
+104288,Multifamily Housing,63.8,82.0,40.7
+157469,Multifamily Housing,63.8,60.0,40.7
+254062,Multifamily Housing,63.9,66.0,40.9
+106109,Multifamily Housing,63.9,94.0,40.9
+141031,Multifamily Housing,64.1,60.0,41.1
+172541,Multifamily Housing,64.3,78.0,41.1
+175728,Multifamily Housing,64.3,32.0,41.1
+150324,Multifamily Housing,64.3,82.0,41.1
+101815,Multifamily Housing,64.3,78.0,41.1
+174204,Multifamily Housing,64.4,43.0,41.4
+172772,Multifamily Housing,64.4,9.0,41.4
+160372,Multifamily Housing,64.5,55.0,41.6
+257189,Multifamily Housing,64.5,88.0,41.6
+160325,Multifamily Housing,64.5,91.0,41.6
+252264,Multifamily Housing,64.6,87.0,41.8
+103970,Multifamily Housing,64.6,82.0,41.8
+254569,Multifamily Housing,64.7,48.0,42.0
+254572,Multifamily Housing,64.7,73.0,42.0
+251257,Multifamily Housing,64.7,87.0,42.0
+101592,Multifamily Housing,64.7,91.0,42.0
+235635,Multifamily Housing,64.7,89.0,42.0
+105749,Multifamily Housing,64.9,42.0,42.3
+257029,Multifamily Housing,64.9,55.0,42.3
+256570,Multifamily Housing,64.9,55.0,42.3
+238850,Multifamily Housing,64.9,95.0,42.3
+228537,Multifamily Housing,65.0,16.0,42.7
+111695,Multifamily Housing,65.1,77.0,42.7
+159594,Multifamily Housing,65.1,91.0,42.7
+117167,Multifamily Housing,65.1,57.0,42.7
+137063,Multifamily Housing,65.2,15.0,43.0
+254343,Multifamily Housing,65.3,70.0,43.0
+250151,Multifamily Housing,65.3,14.0,43.0
+242635,Multifamily Housing,65.4,62.0,43.2
+106223,Multifamily Housing,65.4,83.0,43.2
+255945,Multifamily Housing,65.4,44.0,43.2
+173754,Multifamily Housing,65.5,90.0,43.4
+114120,Multifamily Housing,65.5,54.0,43.4
+252312,Multifamily Housing,65.5,59.0,43.4
+160388,Multifamily Housing,65.5,36.0,43.4
+175535,Multifamily Housing,65.5,15.0,43.4
+157346,Multifamily Housing,65.5,85.0,43.4
+104105,Multifamily Housing,65.5,85.0,43.4
+256809,Multifamily Housing,65.5,50.0,43.4
+175736,Multifamily Housing,65.6,77.0,44.0
+175218,Multifamily Housing,65.6,79.0,44.0
+104239,Multifamily Housing,65.8,83.0,44.2
+256794,Multifamily Housing,65.8,68.0,44.2
+113199,Multifamily Housing,65.8,20.0,44.2
+114228,Multifamily Housing,65.9,64.0,44.4
+250092,Multifamily Housing,66.0,73.0,44.5
+173874,Multifamily Housing,66.1,82.0,44.5
+222598,Multifamily Housing,66.1,77.0,44.5
+242901,Multifamily Housing,66.2,72.0,44.7
+234838,Multifamily Housing,66.2,59.0,44.7
+234823,Multifamily Housing,66.2,84.0,44.7
+113706,Multifamily Housing,66.2,51.0,44.7
+159565,Multifamily Housing,66.2,36.0,44.7
+155614,Multifamily Housing,66.3,72.0,45.1
+222707,Multifamily Housing,66.3,70.0,45.1
+106030,Multifamily Housing,66.3,80.0,45.1
+241747,Multifamily Housing,66.3,37.0,45.1
+256615,Multifamily Housing,66.3,57.0,45.1
+257188,Multifamily Housing,66.3,56.0,45.1
+251252,Multifamily Housing,66.4,75.0,45.5
+174206,Multifamily Housing,66.5,54.0,45.6
+173821,Multifamily Housing,66.5,91.0,45.6
+236913,Multifamily Housing,66.5,73.0,45.6
+175346,Multifamily Housing,66.5,10.0,45.6
+117188,Multifamily Housing,66.5,92.0,45.6
+114125,Multifamily Housing,66.5,80.0,45.6
+157618,Multifamily Housing,66.5,61.0,45.6
+130726,Multifamily Housing,66.5,65.0,45.6
+224416,Multifamily Housing,66.6,28.0,46.2
+219559,Multifamily Housing,66.6,71.0,46.2
+158224,Multifamily Housing,66.6,64.0,46.2
+244592,Multifamily Housing,66.6,74.0,46.2
+188280,Multifamily Housing,66.6,43.0,46.2
+113474,Multifamily Housing,66.7,73.0,46.6
+257026,Multifamily Housing,66.7,91.0,46.6
+251219,Multifamily Housing,66.7,95.0,46.6
+159123,Multifamily Housing,66.9,76.0,46.8
+103315,Multifamily Housing,67.0,49.0,46.9
+255148,Multifamily Housing,67.0,98.0,46.9
+102946,Multifamily Housing,67.1,55.0,47.0
+101527,Multifamily Housing,67.1,84.0,47.0
+239994,Multifamily Housing,67.1,69.0,47.0
+254981,Multifamily Housing,67.1,42.0,47.0
+252020,Multifamily Housing,67.2,88.0,47.3
+256550,Multifamily Housing,67.2,43.0,47.3
+256883,Multifamily Housing,67.2,42.0,47.3
+111157,Multifamily Housing,67.2,34.0,47.3
+253905,Multifamily Housing,67.2,85.0,47.3
+214742,Multifamily Housing,67.2,68.0,47.3
+252247,Multifamily Housing,67.3,78.0,47.8
+257191,Multifamily Housing,67.3,81.0,47.8
+255925,Multifamily Housing,67.4,53.0,48.0
+175059,Multifamily Housing,67.5,44.0,48.0
+239704,Multifamily Housing,67.5,58.0,48.0
+106118,Multifamily Housing,68.0,87.0,48.2
+114200,Multifamily Housing,68.0,56.0,48.2
+227730,Multifamily Housing,68.0,80.0,48.2
+168225,Multifamily Housing,68.2,94.0,48.4
+113602,Multifamily Housing,68.2,82.0,48.4
+256955,Multifamily Housing,68.3,30.0,48.6
+113617,Multifamily Housing,68.3,34.0,48.6
+256795,Multifamily Housing,68.3,60.0,48.6
+256953,Multifamily Housing,68.3,36.0,48.6
+149143,Multifamily Housing,68.4,71.0,48.9
+253980,Multifamily Housing,68.5,81.0,48.9
+256790,Multifamily Housing,68.5,69.0,48.9
+254093,Multifamily Housing,68.5,39.0,48.9
+115816,Multifamily Housing,68.5,56.0,48.9
+256248,Multifamily Housing,68.6,47.0,49.2
+235845,Multifamily Housing,68.6,52.0,49.2
+253987,Multifamily Housing,68.6,82.0,49.2
+106125,Multifamily Housing,68.7,93.0,49.5
+159560,Multifamily Housing,68.7,56.0,49.5
+240215,Multifamily Housing,68.7,59.0,49.5
+256805,Multifamily Housing,68.8,10.0,49.7
+256904,Multifamily Housing,68.8,27.0,49.7
+238973,Multifamily Housing,68.9,76.0,49.8
+160450,Multifamily Housing,69.0,76.0,49.9
+256658,Multifamily Housing,69.1,64.0,50.0
+160243,Multifamily Housing,69.1,42.0,50.0
+251343,Multifamily Housing,69.2,77.0,50.2
+243913,Multifamily Housing,69.2,37.0,50.2
+216479,Multifamily Housing,69.3,66.0,50.3
+111837,Multifamily Housing,69.5,75.0,50.4
+252289,Multifamily Housing,69.5,47.0,50.4
+175358,Multifamily Housing,69.5,77.0,50.4
+260118,Multifamily Housing,69.5,82.0,50.4
+243920,Multifamily Housing,69.6,51.0,50.7
+172106,Multifamily Housing,69.6,55.0,50.7
+252070,Multifamily Housing,69.7,83.0,50.8
+175383,Multifamily Housing,69.8,59.0,50.9
+251254,Multifamily Housing,69.9,66.0,51.0
+254570,Multifamily Housing,69.9,61.0,51.0
+257151,Multifamily Housing,70.0,43.0,51.1
+244600,Multifamily Housing,70.0,59.0,51.1
+175876,Multifamily Housing,70.0,77.0,51.1
+105252,Multifamily Housing,70.1,85.0,51.4
+243745,Multifamily Housing,70.2,57.0,51.4
+250085,Multifamily Housing,70.2,73.0,51.4
+244387,Multifamily Housing,70.2,67.0,51.4
+173880,Multifamily Housing,70.3,80.0,51.7
+117367,Multifamily Housing,70.3,49.0,51.7
+230281,Multifamily Housing,70.3,61.0,51.7
+254075,Multifamily Housing,70.4,61.0,51.9
+251251,Multifamily Housing,70.4,65.0,51.9
+234897,Multifamily Housing,70.4,47.0,51.9
+240557,Multifamily Housing,70.4,73.0,51.9
+160453,Multifamily Housing,70.6,60.0,52.2
+255933,Multifamily Housing,70.6,39.0,52.2
+159561,Multifamily Housing,70.6,21.0,52.2
+254348,Multifamily Housing,70.6,49.0,52.2
+244791,Multifamily Housing,70.7,62.0,52.5
+118892,Multifamily Housing,70.8,50.0,52.6
+206858,Multifamily Housing,70.8,97.0,52.6
+253993,Multifamily Housing,70.9,10.0,52.7
+104789,Multifamily Housing,70.9,81.0,52.7
+251213,Multifamily Housing,70.9,17.0,52.7
+159651,Multifamily Housing,71.0,78.0,53.0
+104300,Multifamily Housing,71.0,70.0,53.0
+257027,Multifamily Housing,71.0,89.0,53.0
+241550,Multifamily Housing,71.0,62.0,53.0
+175595,Multifamily Housing,71.1,42.0,53.3
+105067,Multifamily Housing,71.1,84.0,53.3
+237422,Multifamily Housing,71.1,48.0,53.3
+231019,Multifamily Housing,71.1,76.0,53.3
+255920,Multifamily Housing,71.2,42.0,53.6
+243690,Multifamily Housing,71.2,69.0,53.6
+159728,Multifamily Housing,71.3,93.0,53.7
+102690,Multifamily Housing,71.4,71.0,53.8
+173871,Multifamily Housing,71.4,89.0,53.8
+160300,Multifamily Housing,71.5,67.0,53.9
+160347,Multifamily Housing,71.6,21.0,54.0
+116215,Multifamily Housing,71.6,27.0,54.0
+116786,Multifamily Housing,71.6,56.0,54.0
+145926,Multifamily Housing,71.7,87.0,54.2
+222552,Multifamily Housing,71.8,53.0,54.3
+165020,Multifamily Housing,71.8,87.0,54.3
+101593,Multifamily Housing,71.8,75.0,54.3
+160419,Multifamily Housing,71.8,84.0,54.3
+255922,Multifamily Housing,71.8,36.0,54.3
+242048,Multifamily Housing,71.9,77.0,54.7
+256799,Multifamily Housing,71.9,43.0,54.7
+251241,Multifamily Housing,72.0,45.0,54.8
+118850,Multifamily Housing,72.0,32.0,54.8
+160323,Multifamily Housing,72.1,24.0,55.0
+105490,Multifamily Housing,72.1,82.0,55.0
+105596,Multifamily Housing,72.1,55.0,55.0
+233890,Multifamily Housing,72.2,68.0,55.2
+134136,Multifamily Housing,72.2,69.0,55.2
+157614,Multifamily Housing,72.2,47.0,55.2
+175890,Multifamily Housing,72.3,87.0,55.5
+157607,Multifamily Housing,72.4,80.0,55.5
+160341,Multifamily Housing,72.5,71.0,55.6
+254388,Multifamily Housing,72.5,42.0,55.6
+241168,Multifamily Housing,72.6,72.0,55.8
+172129,Multifamily Housing,72.7,56.0,55.8
+251918,Multifamily Housing,72.7,58.0,55.8
+242605,Multifamily Housing,72.7,71.0,55.8
+244073,Multifamily Housing,72.7,83.0,55.8
+172347,Multifamily Housing,72.8,68.0,56.1
+101363,Multifamily Housing,72.9,40.0,56.2
+260051,Multifamily Housing,72.9,85.0,56.2
+106128,Multifamily Housing,72.9,78.0,56.2
+103731,Multifamily Housing,73.0,61.0,56.4
+252315,Multifamily Housing,73.1,87.0,56.5
+175232,Multifamily Housing,73.1,82.0,56.5
+256962,Multifamily Housing,73.1,66.0,56.5
+251230,Multifamily Housing,73.1,74.0,56.5
+147685,Multifamily Housing,73.2,54.0,56.8
+117174,Multifamily Housing,73.2,86.0,56.8
+105315,Multifamily Housing,73.3,85.0,57.0
+254373,Multifamily Housing,73.3,39.0,57.0
+254999,Multifamily Housing,73.3,48.0,57.0
+159411,Multifamily Housing,73.3,58.0,57.0
+100637,Multifamily Housing,73.4,55.0,57.3
+255948,Multifamily Housing,73.4,24.0,57.3
+173768,Multifamily Housing,73.5,51.0,57.4
+251236,Multifamily Housing,73.6,81.0,57.5
+102083,Multifamily Housing,73.6,61.0,57.5
+159510,Multifamily Housing,73.6,64.0,57.5
+229823,Multifamily Housing,73.6,64.0,57.5
+160369,Multifamily Housing,73.6,75.0,57.5
+173733,Multifamily Housing,73.7,79.0,57.9
+109549,Multifamily Housing,73.7,35.0,57.9
+253904,Multifamily Housing,73.8,42.0,58.0
+257030,Multifamily Housing,73.8,87.0,58.0
+252328,Multifamily Housing,73.8,88.0,58.0
+255955,Multifamily Housing,73.8,26.0,58.0
+243916,Multifamily Housing,73.9,65.0,58.3
+160354,Multifamily Housing,74.0,67.0,58.4
+123202,Multifamily Housing,74.0,61.0,58.4
+242148,Multifamily Housing,74.1,66.0,58.6
+115754,Multifamily Housing,74.2,57.0,58.6
+114543,Multifamily Housing,74.3,84.0,58.7
+116166,Multifamily Housing,74.5,81.0,58.8
+237359,Multifamily Housing,74.5,92.0,58.8
+147834,Multifamily Housing,74.5,78.0,58.8
+113688,Multifamily Housing,74.8,85.0,59.0
+105340,Multifamily Housing,74.8,79.0,59.0
+252333,Multifamily Housing,74.8,74.0,59.0
+113146,Multifamily Housing,74.9,49.0,59.2
+172485,Multifamily Housing,74.9,53.0,59.2
+172797,Multifamily Housing,74.9,36.0,59.2
+105478,Multifamily Housing,75.0,91.0,59.5
+251218,Multifamily Housing,75.1,71.0,59.5
+113507,Multifamily Housing,75.1,44.0,59.5
+157997,Multifamily Housing,75.1,47.0,59.5
+116428,Multifamily Housing,75.2,41.0,59.8
+113587,Multifamily Housing,75.3,10.0,59.8
+160286,Multifamily Housing,75.3,9.0,59.8
+101989,Multifamily Housing,75.4,58.0,60.0
+114866,Multifamily Housing,75.6,76.0,60.1
+160294,Multifamily Housing,75.6,65.0,60.1
+244535,Multifamily Housing,75.7,61.0,60.2
+250102,Multifamily Housing,75.7,74.0,60.2
+114008,Multifamily Housing,75.7,79.0,60.2
+254056,Multifamily Housing,75.8,36.0,60.5
+102232,Multifamily Housing,75.8,77.0,60.5
+244826,Multifamily Housing,75.8,62.0,60.5
+160257,Multifamily Housing,75.9,53.0,60.7
+159044,Multifamily Housing,75.9,84.0,60.7
+159639,Multifamily Housing,76.0,61.0,60.8
+256531,Multifamily Housing,76.0,43.0,60.8
+106122,Multifamily Housing,76.0,62.0,60.8
+150282,Multifamily Housing,76.1,18.0,61.1
+109550,Multifamily Housing,76.2,64.0,61.1
+251245,Multifamily Housing,76.2,79.0,61.1
+254010,Multifamily Housing,76.3,57.0,61.3
+222150,Multifamily Housing,76.3,91.0,61.3
+102435,Multifamily Housing,76.3,3.0,61.3
+114201,Multifamily Housing,76.3,83.0,61.3
+252252,Multifamily Housing,76.4,87.0,61.6
+157602,Multifamily Housing,76.4,41.0,61.6
+104834,Multifamily Housing,76.6,53.0,61.7
+260073,Multifamily Housing,76.8,95.0,61.8
+132821,Multifamily Housing,76.8,68.0,61.8
+244449,Multifamily Housing,76.9,13.0,62.0
+254571,Multifamily Housing,76.9,28.0,62.0
+176009,Multifamily Housing,76.9,40.0,62.0
+240842,Multifamily Housing,76.9,66.0,62.0
+113548,Multifamily Housing,76.9,24.0,62.0
+115046,Multifamily Housing,77.0,33.0,62.3
+254039,Multifamily Housing,77.0,63.0,62.3
+102552,Multifamily Housing,77.1,51.0,62.5
+165827,Multifamily Housing,77.1,85.0,62.5
+158265,Multifamily Housing,77.1,27.0,62.5
+242162,Multifamily Housing,77.2,72.0,62.7
+231205,Multifamily Housing,77.2,67.0,62.7
+137334,Multifamily Housing,77.3,69.0,62.9
+250111,Multifamily Housing,77.4,71.0,63.0
+104430,Multifamily Housing,77.4,52.0,63.0
+105936,Multifamily Housing,77.4,77.0,63.0
+250081,Multifamily Housing,77.4,71.0,63.0
+100485,Multifamily Housing,77.5,50.0,63.3
+104511,Multifamily Housing,77.5,89.0,63.3
+221086,Multifamily Housing,77.6,64.0,63.4
+159245,Multifamily Housing,77.6,62.0,63.4
+113768,Multifamily Housing,77.6,51.0,63.4
+255743,Multifamily Housing,77.6,21.0,63.4
+140771,Multifamily Housing,77.6,58.0,63.4
+102380,Multifamily Housing,77.7,77.0,63.8
+163619,Multifamily Housing,77.7,29.0,63.8
+148481,Multifamily Housing,77.8,78.0,63.9
+243596,Multifamily Housing,77.8,73.0,63.9
+256672,Multifamily Housing,77.8,69.0,63.9
+243345,Multifamily Housing,77.9,58.0,64.2
+252124,Multifamily Housing,78.0,84.0,64.2
+113593,Multifamily Housing,78.1,62.0,64.3
+105792,Multifamily Housing,78.1,94.0,64.3
+175692,Multifamily Housing,78.1,80.0,64.3
+200849,Multifamily Housing,78.1,63.0,64.3
+101999,Multifamily Housing,78.2,82.0,64.6
+237373,Multifamily Housing,78.2,79.0,64.6
+159528,Multifamily Housing,78.2,37.0,64.6
+140991,Multifamily Housing,78.2,47.0,64.6
+251300,Multifamily Housing,78.3,43.0,64.9
+104549,Multifamily Housing,78.4,51.0,65.0
+232841,Multifamily Housing,78.4,70.0,65.0
+113485,Multifamily Housing,78.4,64.0,65.0
+113466,Multifamily Housing,78.4,48.0,65.0
+159896,Multifamily Housing,78.5,53.0,65.3
+251927,Multifamily Housing,78.6,48.0,65.4
+160342,Multifamily Housing,78.6,42.0,65.4
+173907,Multifamily Housing,78.6,49.0,65.4
+254984,Multifamily Housing,78.6,31.0,65.4
+103965,Multifamily Housing,78.7,53.0,65.7
+255023,Multifamily Housing,78.7,34.0,65.7
+158472,Multifamily Housing,78.8,34.0,65.8
+254379,Multifamily Housing,78.8,33.0,65.8
+232062,Multifamily Housing,78.9,29.0,66.0
+244325,Multifamily Housing,79.1,60.0,66.1
+243190,Multifamily Housing,79.1,17.0,66.1
+242654,Multifamily Housing,79.2,54.0,66.2
+240752,Multifamily Housing,79.3,44.0,66.3
+254154,Multifamily Housing,79.3,54.0,66.3
+173715,Multifamily Housing,79.4,90.0,66.4
+251215,Multifamily Housing,79.4,73.0,66.4
+255028,Multifamily Housing,79.5,31.0,66.6
+245071,Multifamily Housing,79.6,91.0,66.7
+252322,Multifamily Housing,79.6,67.0,66.7
+175181,Multifamily Housing,79.6,57.0,66.7
+255952,Multifamily Housing,79.6,48.0,66.7
+114515,Multifamily Housing,79.7,85.0,67.0
+254024,Multifamily Housing,79.8,33.0,67.0
+255965,Multifamily Housing,79.8,58.0,67.0
+256563,Multifamily Housing,79.8,18.0,67.0
+112698,Multifamily Housing,79.9,61.0,67.3
+172542,Multifamily Housing,79.9,45.0,67.3
+253996,Multifamily Housing,80.0,69.0,67.4
+256812,Multifamily Housing,80.1,78.0,67.5
+251249,Multifamily Housing,80.1,98.0,67.5
+255937,Multifamily Housing,80.1,58.0,67.5
+159954,Multifamily Housing,80.2,17.0,67.7
+257186,Multifamily Housing,80.3,79.0,67.8
+239695,Multifamily Housing,80.3,51.0,67.8
+238367,Multifamily Housing,80.4,42.0,68.0
+106618,Multifamily Housing,80.4,21.0,68.0
+254374,Multifamily Housing,80.5,45.0,68.1
+175185,Multifamily Housing,80.5,60.0,68.1
+256663,Multifamily Housing,80.7,39.0,68.3
+158307,Multifamily Housing,80.8,44.0,68.3
+252127,Multifamily Housing,80.9,39.0,68.4
+106121,Multifamily Housing,80.9,75.0,68.4
+252320,Multifamily Housing,80.9,70.0,68.4
+244747,Multifamily Housing,81.0,43.0,68.6
+173710,Multifamily Housing,81.0,74.0,68.6
+256250,Multifamily Housing,81.0,71.0,68.6
+238365,Multifamily Housing,81.0,38.0,68.6
+175477,Multifamily Housing,81.1,57.0,68.9
+260093,Multifamily Housing,81.2,60.0,69.0
+252294,Multifamily Housing,81.2,68.0,69.0
+241007,Multifamily Housing,81.2,19.0,69.0
+115316,Multifamily Housing,81.3,73.0,69.2
+159637,Multifamily Housing,81.3,52.0,69.2
+160296,Multifamily Housing,81.3,73.0,69.2
+113690,Multifamily Housing,81.4,51.0,69.5
+106112,Multifamily Housing,81.4,38.0,69.5
+114861,Multifamily Housing,81.4,52.0,69.5
+158743,Multifamily Housing,81.5,29.0,69.7
+103271,Multifamily Housing,81.5,61.0,69.7
+244017,Multifamily Housing,81.5,40.0,69.7
+103310,Multifamily Housing,81.5,78.0,69.7
+244840,Multifamily Housing,81.5,68.0,69.7
+104261,Multifamily Housing,81.6,46.0,70.1
+159103,Multifamily Housing,81.7,49.0,70.2
+232458,Multifamily Housing,81.8,37.0,70.2
+244503,Multifamily Housing,81.8,70.0,70.2
+102766,Multifamily Housing,81.9,58.0,70.4
+243714,Multifamily Housing,81.9,51.0,70.4
+173861,Multifamily Housing,82.1,50.0,70.5
+165924,Multifamily Housing,82.1,62.0,70.5
+251231,Multifamily Housing,82.1,15.0,70.5
+159100,Multifamily Housing,82.2,61.0,70.8
+251341,Multifamily Housing,82.2,32.0,70.8
+105788,Multifamily Housing,82.2,65.0,70.8
+250100,Multifamily Housing,82.2,70.0,70.8
+112834,Multifamily Housing,82.3,57.0,71.1
+111708,Multifamily Housing,82.3,57.0,71.1
+227642,Multifamily Housing,82.4,56.0,71.2
+114339,Multifamily Housing,82.5,59.0,71.3
+250086,Multifamily Housing,82.5,65.0,71.3
+256655,Multifamily Housing,82.6,96.0,71.4
+115784,Multifamily Housing,82.7,89.0,71.5
+253967,Multifamily Housing,82.8,43.0,71.6
+174209,Multifamily Housing,82.9,38.0,71.7
+102239,Multifamily Housing,83.0,35.0,71.7
+119504,Multifamily Housing,83.0,46.0,71.7
+105483,Multifamily Housing,83.0,75.0,71.7
+115065,Multifamily Housing,83.1,67.0,72.0
+104250,Multifamily Housing,83.1,40.0,72.0
+243626,Multifamily Housing,83.2,44.0,72.1
+241820,Multifamily Housing,83.2,32.0,72.1
+173915,Multifamily Housing,83.2,59.0,72.1
+159287,Multifamily Housing,83.4,43.0,72.3
+238049,Multifamily Housing,83.4,46.0,72.3
+112801,Multifamily Housing,83.4,54.0,72.3
+254246,Multifamily Housing,83.4,46.0,72.3
+256457,Multifamily Housing,83.5,13.0,72.7
+250107,Multifamily Housing,83.5,66.0,72.7
+256630,Multifamily Housing,83.5,15.0,72.7
+160304,Multifamily Housing,83.5,49.0,72.7
+159745,Multifamily Housing,83.5,40.0,72.7
+158651,Multifamily Housing,83.6,47.0,73.0
+229057,Multifamily Housing,83.7,12.0,73.1
+175845,Multifamily Housing,83.7,44.0,73.1
+240122,Multifamily Housing,83.7,22.0,73.1
+112468,Multifamily Housing,83.7,62.0,73.1
+250108,Multifamily Housing,83.8,54.0,73.4
+250114,Multifamily Housing,83.8,80.0,73.4
+172765,Multifamily Housing,83.8,63.0,73.4
+244758,Multifamily Housing,83.9,47.0,73.6
+159525,Multifamily Housing,83.9,8.0,73.6
+254038,Multifamily Housing,84.0,12.0,73.8
+175473,Multifamily Housing,84.1,73.0,73.9
+238480,Multifamily Housing,84.1,48.0,73.9
+254047,Multifamily Housing,84.1,43.0,73.9
+142211,Multifamily Housing,84.1,47.0,73.9
+159924,Multifamily Housing,84.1,62.0,73.9
+101545,Multifamily Housing,84.1,51.0,73.9
+254011,Multifamily Housing,84.1,33.0,73.9
+150992,Multifamily Housing,84.1,35.0,73.9
+158142,Multifamily Housing,84.2,13.0,74.5
+251217,Multifamily Housing,84.2,59.0,74.5
+101013,Multifamily Housing,84.2,55.0,74.5
+173767,Multifamily Housing,84.4,88.0,74.7
+109573,Multifamily Housing,84.4,29.0,74.7
+231520,Multifamily Housing,84.5,52.0,74.8
+159733,Multifamily Housing,84.6,67.0,74.9
+252310,Multifamily Housing,84.6,87.0,74.9
+104263,Multifamily Housing,84.7,44.0,75.1
+114638,Multifamily Housing,84.8,40.0,75.2
+116876,Multifamily Housing,84.9,10.0,75.2
+236822,Multifamily Housing,85.0,32.0,75.3
+159980,Multifamily Housing,85.0,58.0,75.3
+224902,Multifamily Housing,85.1,58.0,75.5
+235739,Multifamily Housing,85.4,49.0,75.5
+175272,Multifamily Housing,85.5,13.0,75.6
+173708,Multifamily Housing,85.5,43.0,75.6
+114196,Multifamily Housing,85.5,52.0,75.6
+173818,Multifamily Housing,85.5,44.0,75.6
+250104,Multifamily Housing,85.6,66.0,75.9
+101899,Multifamily Housing,85.6,78.0,75.9
+158396,Multifamily Housing,85.6,55.0,75.9
+251258,Multifamily Housing,85.6,59.0,75.9
+226985,Multifamily Housing,85.7,68.0,76.2
+243071,Multifamily Housing,85.7,54.0,76.2
+173752,Multifamily Housing,85.8,60.0,76.4
+160305,Multifamily Housing,85.9,26.0,76.4
+251278,Multifamily Housing,86.0,38.0,76.5
+175808,Multifamily Housing,86.0,30.0,76.5
+105921,Multifamily Housing,86.0,79.0,76.5
+114316,Multifamily Housing,86.1,30.0,76.7
+111978,Multifamily Housing,86.3,47.0,76.8
+252216,Multifamily Housing,86.3,67.0,76.8
+157458,Multifamily Housing,86.4,59.0,77.0
+108602,Multifamily Housing,86.5,55.0,77.0
+114291,Multifamily Housing,86.5,74.0,77.0
+174279,Multifamily Housing,86.5,49.0,77.0
+254387,Multifamily Housing,86.6,21.0,77.3
+159739,Multifamily Housing,86.8,70.0,77.3
+243776,Multifamily Housing,86.9,53.0,77.4
+159310,Multifamily Housing,87.0,9.0,77.5
+244340,Multifamily Housing,87.1,63.0,77.6
+257154,Multifamily Housing,87.1,57.0,77.6
+238787,Multifamily Housing,87.1,5.0,77.6
+251996,Multifamily Housing,87.2,36.0,77.8
+160429,Multifamily Housing,87.3,8.0,77.9
+159311,Multifamily Housing,87.4,7.0,78.0
+256532,Multifamily Housing,87.4,12.0,78.0
+173875,Multifamily Housing,87.5,68.0,78.1
+243703,Multifamily Housing,87.5,71.0,78.1
+173773,Multifamily Housing,87.5,60.0,78.1
+159326,Multifamily Housing,87.5,57.0,78.1
+250101,Multifamily Housing,87.5,60.0,78.1
+244550,Multifamily Housing,87.7,36.0,78.5
+101710,Multifamily Housing,87.8,11.0,78.6
+144572,Multifamily Housing,87.8,51.0,78.6
+111038,Multifamily Housing,87.9,48.0,78.7
+239630,Multifamily Housing,87.9,40.0,78.7
+254012,Multifamily Housing,88.1,59.0,78.9
+250093,Multifamily Housing,88.3,67.0,78.9
+157165,Multifamily Housing,88.3,75.0,78.9
+103738,Multifamily Housing,88.3,67.0,78.9
+103273,Multifamily Housing,88.5,68.0,79.2
+244333,Multifamily Housing,88.5,47.0,79.2
+251229,Multifamily Housing,88.5,63.0,79.2
+252317,Multifamily Housing,88.5,85.0,79.2
+107939,Multifamily Housing,88.6,18.0,79.5
+243937,Multifamily Housing,88.6,32.0,79.5
+105608,Multifamily Housing,88.7,36.0,79.6
+254094,Multifamily Housing,88.7,55.0,79.6
+260077,Multifamily Housing,88.8,56.0,79.8
+238355,Multifamily Housing,88.9,35.0,79.8
+234374,Multifamily Housing,88.9,22.0,79.8
+173857,Multifamily Housing,89.1,58.0,80.0
+146136,Multifamily Housing,89.3,40.0,80.1
+173934,Multifamily Housing,89.4,47.0,80.2
+159649,Multifamily Housing,89.4,64.0,80.2
+256639,Multifamily Housing,89.5,35.0,80.3
+238554,Multifamily Housing,89.6,81.0,80.4
+116716,Multifamily Housing,89.7,50.0,80.5
+240019,Multifamily Housing,89.8,12.0,80.5
+244318,Multifamily Housing,89.9,58.0,80.6
+233920,Multifamily Housing,89.9,27.0,80.6
+159312,Multifamily Housing,89.9,64.0,80.6
+250095,Multifamily Housing,89.9,60.0,80.6
+114252,Multifamily Housing,90.0,63.0,80.9
+250089,Multifamily Housing,90.0,62.0,80.9
+160345,Multifamily Housing,90.1,79.0,81.1
+174135,Multifamily Housing,90.2,46.0,81.1
+159323,Multifamily Housing,90.4,62.0,81.2
+159800,Multifamily Housing,90.4,5.0,81.2
+159740,Multifamily Housing,90.4,64.0,81.2
+241377,Multifamily Housing,90.5,26.0,81.4
+147855,Multifamily Housing,90.6,26.0,81.5
+250091,Multifamily Housing,90.6,52.0,81.5
+104238,Multifamily Housing,90.7,32.0,81.7
+252286,Multifamily Housing,90.8,83.0,81.7
+101090,Multifamily Housing,90.9,61.0,81.8
+105617,Multifamily Housing,90.9,20.0,81.8
+251237,Multifamily Housing,91.0,48.0,82.0
+106017,Multifamily Housing,91.2,61.0,82.0
+241410,Multifamily Housing,91.2,39.0,82.0
+160285,Multifamily Housing,91.3,61.0,82.2
+242554,Multifamily Housing,91.4,56.0,82.3
+158644,Multifamily Housing,91.4,34.0,82.3
+177806,Multifamily Housing,91.5,30.0,82.4
+254262,Multifamily Housing,91.8,39.0,82.5
+160394,Multifamily Housing,91.8,43.0,82.5
+157280,Multifamily Housing,91.9,57.0,82.7
+260032,Multifamily Housing,92.0,12.0,82.7
+105034,Multifamily Housing,92.0,67.0,82.7
+100317,Multifamily Housing,92.1,60.0,82.9
+255005,Multifamily Housing,92.2,6.0,83.0
+113764,Multifamily Housing,92.2,49.0,83.0
+240953,Multifamily Housing,92.2,42.0,83.0
+142232,Multifamily Housing,92.3,75.0,83.2
+256810,Multifamily Housing,92.3,28.0,83.2
+250079,Multifamily Housing,92.5,57.0,83.3
+117248,Multifamily Housing,92.5,19.0,83.3
+241405,Multifamily Housing,92.7,21.0,83.5
+251267,Multifamily Housing,92.7,40.0,83.5
+173730,Multifamily Housing,92.8,72.0,83.6
+255006,Multifamily Housing,92.9,34.0,83.7
+100375,Multifamily Housing,93.0,35.0,83.8
+159513,Multifamily Housing,93.2,8.0,83.9
+105989,Multifamily Housing,93.4,59.0,83.9
+160279,Multifamily Housing,93.5,4.0,84.0
+160392,Multifamily Housing,93.5,39.0,84.0
+250088,Multifamily Housing,93.6,60.0,84.2
+104838,Multifamily Housing,93.6,73.0,84.2
+254998,Multifamily Housing,93.6,23.0,84.2
+113569,Multifamily Housing,93.7,44.0,84.4
+175894,Multifamily Housing,93.9,32.0,84.5
+159659,Multifamily Housing,94.0,52.0,84.5
+252219,Multifamily Housing,94.1,31.0,84.6
+175760,Multifamily Housing,94.3,49.0,84.7
+250099,Multifamily Housing,94.3,53.0,84.7
+102284,Multifamily Housing,94.4,60.0,84.8
+243108,Multifamily Housing,94.5,26.0,84.9
+254068,Multifamily Housing,94.5,19.0,84.9
+101643,Multifamily Housing,94.9,74.0,85.1
+242172,Multifamily Housing,95.0,31.0,85.2
+250175,Multifamily Housing,95.0,28.0,85.2
+244613,Multifamily Housing,95.1,73.0,85.3
+256490,Multifamily Housing,95.1,31.0,85.3
+160270,Multifamily Housing,95.3,15.0,85.5
+158740,Multifamily Housing,95.3,26.0,85.5
+103182,Multifamily Housing,95.4,28.0,85.6
+243578,Multifamily Housing,95.5,38.0,85.7
+159249,Multifamily Housing,95.5,27.0,85.7
+172318,Multifamily Housing,95.5,23.0,85.7
+106101,Multifamily Housing,95.6,74.0,85.9
+254052,Multifamily Housing,95.6,12.0,85.9
+160262,Multifamily Housing,95.7,39.0,86.1
+175334,Multifamily Housing,95.7,44.0,86.1
+242629,Multifamily Housing,95.8,28.0,86.2
+102270,Multifamily Housing,95.8,75.0,86.2
+101703,Multifamily Housing,95.8,12.0,86.2
+255970,Multifamily Housing,95.9,4.0,86.4
+159729,Multifamily Housing,95.9,47.0,86.4
+112954,Multifamily Housing,95.9,51.0,86.4
+102926,Multifamily Housing,96.0,63.0,86.7
+172115,Multifamily Housing,96.0,48.0,86.7
+158873,Multifamily Housing,96.1,64.0,86.8
+105441,Multifamily Housing,96.1,61.0,86.8
+175878,Multifamily Housing,96.5,7.0,87.0
+158647,Multifamily Housing,96.5,19.0,87.0
+244182,Multifamily Housing,96.5,30.0,87.0
+173845,Multifamily Housing,96.5,61.0,87.0
+251282,Multifamily Housing,96.6,51.0,87.3
+251930,Multifamily Housing,96.6,42.0,87.3
+156840,Multifamily Housing,96.6,44.0,87.3
+242661,Multifamily Housing,96.6,37.0,87.3
+104237,Multifamily Housing,96.7,24.0,87.6
+250109,Multifamily Housing,96.8,36.0,87.7
+173949,Multifamily Housing,96.8,64.0,87.7
+114819,Multifamily Housing,96.8,46.0,87.7
+172443,Multifamily Housing,96.9,15.0,87.9
+255012,Multifamily Housing,97.0,47.0,88.0
+254109,Multifamily Housing,97.1,46.0,88.0
+254082,Multifamily Housing,97.3,80.0,88.1
+112515,Multifamily Housing,97.5,47.0,88.2
+251281,Multifamily Housing,97.5,59.0,88.2
+243683,Multifamily Housing,97.6,46.0,88.3
+101981,Multifamily Housing,97.7,60.0,88.4
+116413,Multifamily Housing,98.1,49.0,88.5
+160246,Multifamily Housing,98.2,72.0,88.6
+256728,Multifamily Housing,98.3,20.0,88.6
+104278,Multifamily Housing,98.3,41.0,88.6
+103264,Multifamily Housing,99.1,37.0,88.8
+112760,Multifamily Housing,99.2,64.0,88.9
+260034,Multifamily Housing,99.3,20.0,88.9
+105983,Multifamily Housing,99.3,10.0,88.9
+173804,Multifamily Housing,99.4,37.0,89.1
+116715,Multifamily Housing,99.5,66.0,89.2
+124139,Multifamily Housing,99.5,4.0,89.2
+250077,Multifamily Housing,99.6,17.0,89.3
+243278,Multifamily Housing,99.6,45.0,89.3
+101032,Multifamily Housing,99.7,48.0,89.5
+253957,Multifamily Housing,100.1,15.0,89.5
+159646,Multifamily Housing,100.1,29.0,89.5
+242510,Multifamily Housing,100.2,23.0,89.7
+160451,Multifamily Housing,100.2,13.0,89.7
+256882,Multifamily Housing,101.1,71.0,89.8
+115231,Multifamily Housing,101.1,70.0,89.8
+159936,Multifamily Housing,101.4,44.0,90.0
+102487,Multifamily Housing,101.4,62.0,90.0
+160448,Multifamily Housing,101.8,67.0,90.2
+114858,Multifamily Housing,101.9,8.0,90.2
+172800,Multifamily Housing,102.0,63.0,90.3
+116749,Multifamily Housing,102.0,60.0,90.3
+100947,Multifamily Housing,102.1,34.0,90.5
+243057,Multifamily Housing,102.1,27.0,90.5
+175896,Multifamily Housing,102.1,57.0,90.5
+105987,Multifamily Housing,102.2,42.0,90.7
+102556,Multifamily Housing,102.3,18.0,90.8
+252250,Multifamily Housing,102.4,55.0,90.8
+233452,Multifamily Housing,102.4,15.0,90.8
+222943,Multifamily Housing,102.5,50.0,91.0
+239488,Multifamily Housing,102.7,10.0,91.1
+159736,Multifamily Housing,102.8,52.0,91.1
+105653,Multifamily Housing,102.9,15.0,91.2
+117189,Multifamily Housing,103.0,23.0,91.3
+251239,Multifamily Housing,103.1,42.0,91.4
+172110,Multifamily Housing,103.3,60.0,91.4
+260086,Multifamily Housing,103.4,72.0,91.5
+250072,Multifamily Housing,103.5,58.0,91.6
+234641,Multifamily Housing,103.6,31.0,91.7
+253964,Multifamily Housing,103.8,50.0,91.7
+173718,Multifamily Housing,103.8,66.0,91.7
+105360,Multifamily Housing,103.8,41.0,91.7
+172789,Multifamily Housing,103.8,57.0,91.7
+173935,Multifamily Housing,104.0,26.0,92.0
+233760,Multifamily Housing,104.0,33.0,92.0
+175421,Multifamily Housing,104.1,27.0,92.2
+254573,Multifamily Housing,104.2,15.0,92.3
+148673,Multifamily Housing,104.4,4.0,92.3
+175973,Multifamily Housing,104.4,41.0,92.3
+158227,Multifamily Housing,104.7,33.0,92.5
+105697,Multifamily Housing,104.8,89.0,92.6
+175242,Multifamily Housing,105.0,26.0,92.7
+172103,Multifamily Housing,105.1,26.0,92.7
+133059,Multifamily Housing,105.3,52.0,92.8
+243692,Multifamily Housing,105.3,46.0,92.8
+251765,Multifamily Housing,105.3,46.0,92.8
+159893,Multifamily Housing,105.4,39.0,93.0
+250083,Multifamily Housing,105.4,53.0,93.0
+159999,Multifamily Housing,105.9,46.0,93.2
+250106,Multifamily Housing,106.3,33.0,93.3
+240068,Multifamily Housing,106.5,26.0,93.3
+251301,Multifamily Housing,106.5,26.0,93.3
+175907,Multifamily Housing,106.7,38.0,93.5
+102340,Multifamily Housing,106.8,8.0,93.6
+250113,Multifamily Housing,107.1,39.0,93.6
+241989,Multifamily Housing,107.3,32.0,93.7
+175711,Multifamily Housing,107.7,34.0,93.8
+102337,Multifamily Housing,107.9,40.0,93.9
+106103,Multifamily Housing,108.0,48.0,93.9
+175329,Multifamily Housing,108.0,14.0,93.9
+113591,Multifamily Housing,108.4,9.0,94.1
+159981,Multifamily Housing,108.9,21.0,94.2
+252326,Multifamily Housing,109.0,16.0,94.2
+172130,Multifamily Housing,109.3,51.0,94.3
+159418,Multifamily Housing,109.5,31.0,94.4
+254226,Multifamily Housing,109.6,58.0,94.5
+103580,Multifamily Housing,109.6,24.0,94.5
+243246,Multifamily Housing,110.0,20.0,94.6
+113933,Multifamily Housing,110.4,35.0,94.7
+173868,Multifamily Housing,111.2,51.0,94.8
+159905,Multifamily Housing,111.6,40.0,94.8
+105790,Multifamily Housing,111.6,27.0,94.8
+114282,Multifamily Housing,111.9,19.0,95.0
+175891,Multifamily Housing,111.9,30.0,95.0
+251946,Multifamily Housing,112.1,3.0,95.2
+175046,Multifamily Housing,112.6,10.0,95.2
+148504,Multifamily Housing,112.6,43.0,95.2
+175927,Multifamily Housing,112.7,18.0,95.4
+100438,Multifamily Housing,113.0,10.0,95.5
+255740,Multifamily Housing,113.1,9.0,95.5
+112320,Multifamily Housing,113.4,17.0,95.6
+252253,Multifamily Housing,113.6,32.0,95.7
+106159,Multifamily Housing,113.8,47.0,95.8
+250087,Multifamily Housing,114.0,10.0,95.8
+159892,Multifamily Housing,114.1,39.0,95.9
+175960,Multifamily Housing,114.1,30.0,95.9
+112724,Multifamily Housing,114.3,25.0,96.1
+251766,Multifamily Housing,114.6,44.0,96.1
+160370,Multifamily Housing,114.8,29.0,96.2
+260184,Multifamily Housing,115.0,35.0,96.3
+160278,Multifamily Housing,115.3,26.0,96.4
+116536,Multifamily Housing,115.3,20.0,96.4
+242950,Multifamily Housing,115.4,13.0,96.5
+250082,Multifamily Housing,115.4,33.0,96.5
+101705,Multifamily Housing,116.5,12.0,96.7
+257185,Multifamily Housing,116.8,14.0,96.7
+250075,Multifamily Housing,117.0,26.0,96.8
+102238,Multifamily Housing,117.4,13.0,96.9
+257183,Multifamily Housing,117.7,22.0,97.0
+252266,Multifamily Housing,117.8,11.0,97.0
+251268,Multifamily Housing,118.3,10.0,97.1
+240573,Multifamily Housing,119.0,17.0,97.2
+250069,Multifamily Housing,119.4,12.0,97.3
+260042,Multifamily Housing,119.8,6.0,97.3
+158668,Multifamily Housing,120.2,56.0,97.4
+254009,Multifamily Housing,120.4,9.0,97.5
+172787,Multifamily Housing,120.6,35.0,97.6
+244591,Multifamily Housing,121.2,3.0,97.7
+251240,Multifamily Housing,121.3,18.0,97.7
+175053,Multifamily Housing,121.8,12.0,97.8
+250112,Multifamily Housing,122.0,37.0,97.9
+254993,Multifamily Housing,122.1,3.0,98.0
+159807,Multifamily Housing,122.8,18.0,98.0
+121222,Multifamily Housing,122.8,9.0,98.0
+105819,Multifamily Housing,124.0,16.0,98.2
+105530,Multifamily Housing,124.1,24.0,98.3
+157975,Multifamily Housing,124.3,33.0,98.3
+105488,Multifamily Housing,124.4,17.0,98.4
+160397,Multifamily Housing,125.0,9.0,98.5
+104931,Multifamily Housing,125.1,24.0,98.6
+228455,Multifamily Housing,125.8,21.0,98.6
+172788,Multifamily Housing,126.0,30.0,98.7
+159417,Multifamily Housing,126.1,32.0,98.8
+250074,Multifamily Housing,126.3,13.0,98.9
+243199,Multifamily Housing,126.9,3.0,98.9
+157887,Multifamily Housing,127.1,13.0,99.0
+251246,Multifamily Housing,127.2,10.0,99.1
+159661,Multifamily Housing,128.2,8.0,99.2
+159419,Multifamily Housing,128.4,16.0,99.2
+252259,Multifamily Housing,128.6,44.0,99.3
+157161,Multifamily Housing,129.4,4.0,99.4
+159983,Multifamily Housing,129.9,24.0,99.5
+256076,Multifamily Housing,130.2,7.0,99.5
+105768,Multifamily Housing,131.4,16.0,99.6
+175824,Multifamily Housing,132.1,20.0,99.7
+254077,Multifamily Housing,133.0,12.0,99.8
+112607,Multifamily Housing,133.8,14.0,99.8
+101579,Multifamily Housing,134.0,13.0,99.9
+110854,Multifamily Housing,134.1,7.0,100.0
+252218,Office,19.5,96.0,0.3
+101846,Office,29.2,87.0,0.7
+174123,Office,29.8,95.0,1.0
+256888,Office,30.5,98.0,1.3
+257000,Office,31.0,96.0,1.6
+158088,Office,31.4,91.0,2.0
+101567,Office,31.8,98.0,2.3
+157208,Office,33.4,97.0,2.6
+101887,Office,33.5,87.0,3.0
+160211,Office,34.8,89.0,3.3
+101715,Office,35.6,88.0,3.6
+175995,Office,35.6,89.0,3.6
+101559,Office,36.1,88.0,4.3
+101912,Office,36.3,91.0,4.6
+251228,Office,36.7,83.0,4.9
+103598,Office,36.8,83.0,5.3
+100730,Office,36.9,80.0,5.6
+101791,Office,36.9,77.0,5.6
+101765,Office,36.9,81.0,5.6
+101872,Office,37.4,78.0,6.6
+156731,Office,37.8,82.0,6.9
+103711,Office,37.9,81.0,7.2
+175895,Office,38.2,83.0,7.6
+101839,Office,38.5,95.0,7.9
+103739,Office,38.5,78.0,7.9
+103605,Office,38.6,83.0,8.6
+101748,Office,38.9,82.0,8.9
+101838,Office,38.9,81.0,8.9
+101934,Office,38.9,87.0,8.9
+103804,Office,39.5,85.0,9.9
+101682,Office,40.7,91.0,10.2
+101813,Office,41.0,75.0,10.5
+156373,Office,41.0,90.0,10.5
+101736,Office,41.2,88.0,11.2
+101923,Office,41.3,80.0,11.5
+103679,Office,41.3,82.0,11.5
+257173,Office,41.5,94.0,12.2
+255924,Office,41.6,76.0,12.5
+175943,Office,41.8,92.0,12.8
+101739,Office,41.9,81.0,13.2
+101812,Office,41.9,86.0,13.2
+101918,Office,42.0,71.0,13.8
+256900,Office,42.6,91.0,14.1
+257149,Office,42.7,69.0,14.5
+131633,Office,43.3,92.0,14.8
+251266,Office,43.3,90.0,14.8
+100729,Office,43.3,88.0,14.8
+101871,Office,43.5,73.0,15.8
+257167,Office,43.5,79.0,15.8
+103644,Office,43.5,80.0,15.8
+250001,Office,43.5,71.0,15.8
+160046,Office,43.6,86.0,17.1
+101924,Office,43.7,84.0,17.4
+103604,Office,43.7,78.0,17.4
+101834,Office,43.9,70.0,18.1
+250134,Office,44.0,89.0,18.4
+101722,Office,44.6,87.0,18.8
+103600,Office,44.7,75.0,19.1
+101716,Office,45.2,81.0,19.4
+173658,Office,45.7,88.0,19.7
+175975,Office,45.7,71.0,19.7
+101718,Office,45.9,73.0,20.4
+251222,Office,46.0,59.0,20.7
+120503,Office,46.1,53.0,21.1
+101745,Office,46.1,76.0,21.1
+256877,Office,46.2,79.0,21.7
+130442,Office,46.6,96.0,22.0
+101789,Office,46.7,68.0,22.4
+254160,Office,46.7,83.0,22.4
+125048,Office,46.7,69.0,22.4
+101850,Office,46.9,92.0,23.4
+251227,Office,46.9,83.0,23.4
+156536,Office,47.2,69.0,24.0
+130634,Office,47.2,75.0,24.0
+101907,Office,47.5,76.0,24.7
+101788,Office,47.7,77.0,25.0
+101848,Office,47.9,79.0,25.3
+257179,Office,48.4,96.0,25.7
+253965,Office,48.4,91.0,25.7
+103626,Office,48.5,93.0,26.3
+101987,Office,49.3,66.0,26.6
+101943,Office,49.6,79.0,27.0
+101760,Office,49.6,76.0,27.0
+101674,Office,49.6,78.0,27.0
+101929,Office,49.9,92.0,28.0
+134792,Office,50.0,92.0,28.3
+101854,Office,50.5,88.0,28.6
+101733,Office,50.6,64.0,28.9
+158405,Office,50.8,84.0,29.3
+103597,Office,50.9,82.0,29.6
+101799,Office,51.3,67.0,29.9
+101867,Office,51.4,66.0,30.3
+103699,Office,51.6,91.0,30.6
+103601,Office,51.6,88.0,30.6
+257178,Office,51.8,94.0,31.3
+175679,Office,51.8,76.0,31.3
+250129,Office,51.8,71.0,31.3
+101727,Office,52.5,70.0,32.2
+173671,Office,52.7,73.0,32.6
+158184,Office,52.7,61.0,32.6
+103602,Office,52.8,76.0,33.2
+101679,Office,53.5,93.0,33.6
+101766,Office,54.2,76.0,33.9
+101881,Office,54.4,84.0,34.2
+103781,Office,54.6,86.0,34.5
+256539,Office,54.7,84.0,34.9
+254616,Office,54.8,77.0,35.2
+101891,Office,54.8,87.0,35.2
+103645,Office,55.0,76.0,35.9
+250155,Office,55.2,65.0,36.2
+101738,Office,55.3,75.0,36.5
+132278,Office,55.4,66.0,36.8
+260132,Office,55.5,75.0,37.2
+101753,Office,56.1,85.0,37.5
+101862,Office,56.4,73.0,37.8
+103696,Office,56.7,72.0,38.2
+103721,Office,56.7,84.0,38.2
+158422,Office,56.9,60.0,38.8
+251919,Office,57.0,84.0,39.1
+251225,Office,57.2,78.0,39.5
+101958,Office,57.2,78.0,39.5
+251226,Office,57.3,86.0,40.1
+257180,Office,57.5,73.0,40.5
+255147,Office,57.7,54.0,40.8
+173597,Office,57.7,72.0,40.8
+103596,Office,58.1,65.0,41.4
+256547,Office,58.4,86.0,41.8
+101910,Office,58.6,73.0,42.1
+175523,Office,58.9,71.0,42.4
+253984,Office,58.9,81.0,42.4
+103766,Office,59.3,71.0,43.1
+251224,Office,59.3,44.0,43.1
+101913,Office,59.4,74.0,43.8
+101731,Office,59.6,79.0,44.1
+253988,Office,59.6,87.0,44.1
+101919,Office,59.9,78.0,44.7
+132798,Office,59.9,77.0,44.7
+100019,Office,60.2,80.0,45.4
+158438,Office,60.2,78.0,45.4
+103687,Office,60.6,80.0,46.1
+101868,Office,60.6,83.0,46.1
+256249,Office,60.6,87.0,46.1
+101865,Office,60.7,78.0,47.0
+256124,Office,61.1,83.0,47.4
+156782,Office,61.3,77.0,47.7
+160130,Office,61.4,58.0,48.0
+120347,Office,61.6,81.0,48.4
+158380,Office,61.6,79.0,48.4
+103651,Office,61.8,56.0,49.0
+102336,Office,62.1,86.0,49.3
+118349,Office,62.2,65.0,49.7
+174289,Office,62.5,64.0,50.0
+160438,Office,62.8,75.0,50.3
+103677,Office,63.5,68.0,50.7
+256782,Office,63.8,66.0,51.0
+134911,Office,63.9,72.0,51.3
+172131,Office,64.0,85.0,51.6
+101920,Office,64.0,76.0,51.6
+101797,Office,64.1,87.0,52.3
+175987,Office,64.1,55.0,52.3
+101795,Office,64.7,81.0,53.0
+135181,Office,64.8,79.0,53.3
+160157,Office,65.1,90.0,53.6
+101856,Office,65.2,70.0,53.9
+156711,Office,65.2,70.0,53.9
+131291,Office,65.3,82.0,54.6
+256263,Office,65.3,71.0,54.6
+158133,Office,65.5,76.0,55.3
+134790,Office,65.6,58.0,55.6
+101744,Office,65.7,80.0,55.9
+103643,Office,65.8,81.0,56.3
+252324,Office,66.0,76.0,56.6
+252073,Office,66.1,29.0,56.9
+101790,Office,66.5,72.0,57.2
+102157,Office,66.8,80.0,57.6
+158406,Office,67.0,79.0,57.9
+101717,Office,67.3,67.0,58.2
+103628,Office,67.3,87.0,58.2
+101713,Office,67.4,79.0,58.9
+251276,Office,67.6,74.0,59.2
+173488,Office,67.8,58.0,59.5
+103640,Office,67.9,73.0,59.9
+101801,Office,68.1,43.0,60.2
+156557,Office,68.4,70.0,60.5
+118351,Office,68.8,53.0,60.9
+173625,Office,69.0,79.0,61.2
+103653,Office,69.2,61.0,61.5
+174028,Office,69.5,33.0,61.8
+103812,Office,69.7,51.0,62.2
+251221,Office,69.7,78.0,62.2
+256709,Office,69.9,77.0,62.8
+158414,Office,70.0,77.0,63.2
+119128,Office,70.0,70.0,63.2
+101804,Office,70.2,78.0,63.8
+175529,Office,70.3,77.0,64.1
+251768,Office,70.6,62.0,64.5
+103689,Office,70.7,88.0,64.8
+159283,Office,70.9,48.0,65.1
+156576,Office,71.0,58.0,65.5
+160326,Office,72.0,90.0,65.8
+121043,Office,72.3,72.0,66.1
+101900,Office,72.5,71.0,66.4
+256836,Office,72.6,50.0,66.8
+174182,Office,72.9,77.0,67.1
+103743,Office,73.1,79.0,67.4
+101969,Office,73.2,65.0,67.8
+100447,Office,73.7,77.0,68.1
+253986,Office,73.7,73.0,68.1
+250067,Office,73.7,57.0,68.1
+251460,Office,74.4,68.0,69.1
+172124,Office,74.6,48.0,69.4
+251346,Office,74.7,58.0,69.7
+101827,Office,74.9,78.0,70.1
+175474,Office,74.9,33.0,70.1
+251379,Office,75.0,47.0,70.7
+173617,Office,75.4,60.0,71.1
+173642,Office,75.6,48.0,71.4
+103639,Office,76.3,72.0,71.7
+103798,Office,76.3,72.0,71.7
+101889,Office,76.5,62.0,72.4
+101038,Office,77.2,90.0,72.7
+101787,Office,77.2,90.0,72.7
+101950,Office,77.2,73.0,72.7
+256566,Office,77.4,24.0,73.7
+164980,Office,78.1,22.0,74.0
+158392,Office,78.6,68.0,74.3
+101874,Office,78.7,36.0,74.7
+103815,Office,79.0,75.0,75.0
+126141,Office,79.4,9.0,75.3
+250148,Office,79.6,78.0,75.7
+103705,Office,79.6,79.0,75.7
+101707,Office,80.1,50.0,76.3
+103595,Office,80.2,81.0,76.6
+103759,Office,80.4,57.0,77.0
+131155,Office,82.3,33.0,77.3
+101709,Office,82.6,71.0,77.6
+252095,Office,82.8,72.0,78.0
+156076,Office,83.3,40.0,78.3
+103594,Office,83.7,58.0,78.6
+256886,Office,83.7,70.0,78.6
+175475,Office,84.0,62.0,79.3
+129920,Office,84.3,51.0,79.6
+101756,Office,84.7,61.0,79.9
+250146,Office,84.8,43.0,80.3
+174294,Office,84.9,47.0,80.6
+175751,Office,84.9,55.0,80.6
+103698,Office,85.7,82.0,81.3
+160237,Office,86.9,74.0,81.6
+256555,Office,86.9,40.0,81.6
+103692,Office,87.5,54.0,82.2
+255919,Office,87.7,32.0,82.6
+101878,Office,87.8,71.0,82.9
+173618,Office,88.6,51.0,83.2
+173322,Office,89.1,74.0,83.6
+165253,Office,89.2,52.0,83.9
+250176,Office,91.0,42.0,84.2
+103641,Office,91.3,56.0,84.5
+101954,Office,92.1,31.0,84.9
+101968,Office,92.7,51.0,85.2
+134533,Office,93.3,51.0,85.5
+251784,Office,93.4,46.0,85.9
+100851,Office,93.6,39.0,86.2
+101841,Office,94.2,66.0,86.5
+251896,Office,94.8,73.0,86.8
+111893,Office,96.5,98.0,87.2
+101807,Office,96.5,62.0,87.2
+101961,Office,96.6,64.0,87.8
+119387,Office,96.9,54.0,88.2
+105938,Office,97.7,38.0,88.5
+254163,Office,97.7,41.0,88.5
+252057,Office,98.5,52.0,89.1
+252060,Office,99.3,48.0,89.5
+250144,Office,100.6,58.0,89.8
+172379,Office,100.8,43.0,90.1
+101876,Office,102.7,53.0,90.5
+135103,Office,103.2,14.0,90.8
+103606,Office,103.7,32.0,91.1
+256834,Office,104.0,67.0,91.4
+135113,Office,105.6,49.0,91.8
+101560,Office,106.0,40.0,92.1
+103816,Office,107.2,58.0,92.4
+160184,Office,107.3,60.0,92.8
+164517,Office,107.3,62.0,92.8
+250150,Office,108.5,38.0,93.4
+175961,Office,111.4,53.0,93.8
+252042,Office,114.6,57.0,94.1
+128800,Office,115.8,53.0,94.4
+250060,Office,117.4,41.0,94.7
+250145,Office,118.3,33.0,95.1
+252048,Office,118.4,61.0,95.4
+251769,Office,119.3,4.0,95.7
+253989,Office,119.7,10.0,96.1
+255930,Office,125.7,25.0,96.4
+251286,Office,128.5,38.0,96.7
+135134,Office,129.1,61.0,97.0
+176010,Office,129.6,23.0,97.4
+101972,Office,130.9,50.0,97.7
+250115,Office,133.4,33.0,98.0
+250059,Office,147.0,14.0,98.4
+251992,Office,147.5,42.0,98.7
+250140,Office,162.8,3.0,99.0
+254978,Office,168.6,28.0,99.3
+172394,Office,195.6,55.0,99.7
+172544,Office,229.1,6.0,100.0
+254170,Residence Hall/Dormitory,44.9,73.0,5.6
+256502,Residence Hall/Dormitory,51.5,95.0,11.1
+173888,Residence Hall/Dormitory,59.6,83.0,16.7
+160412,Residence Hall/Dormitory,61.0,74.0,22.2
+254172,Residence Hall/Dormitory,63.4,72.0,27.8
+173930,Residence Hall/Dormitory,67.9,69.0,33.3
+105533,Residence Hall/Dormitory,69.1,82.0,38.9
+161053,Residence Hall/Dormitory,71.3,75.0,44.4
+156942,Residence Hall/Dormitory,75.2,65.0,50.0
+254181,Residence Hall/Dormitory,80.8,74.0,55.6
+254381,Residence Hall/Dormitory,85.4,69.0,61.1
+173632,Residence Hall/Dormitory,93.2,64.0,66.7
+250167,Residence Hall/Dormitory,98.9,58.0,72.2
+254165,Residence Hall/Dormitory,111.5,50.0,77.8
+252043,Residence Hall/Dormitory,116.2,44.0,83.3
+103681,Residence Hall/Dormitory,119.4,44.0,88.9
+254169,Residence Hall/Dormitory,120.8,29.0,94.4
+254389,Residence Hall/Dormitory,123.3,29.0,100.0
+118831,Retail Store,20.7,99.0,3.1
+100393,Retail Store,27.1,92.0,6.3
+251233,Retail Store,43.4,83.0,9.4
+166543,Retail Store,43.5,87.0,12.5
+140247,Retail Store,47.1,86.0,15.6
+127047,Retail Store,60.1,13.0,18.8
+159529,Retail Store,62.5,26.0,21.9
+251312,Retail Store,63.4,85.0,25.0
+119055,Retail Store,67.7,78.0,28.1
+120083,Retail Store,70.7,75.0,31.3
+172343,Retail Store,72.1,65.0,34.4
+120137,Retail Store,73.1,55.0,37.5
+173948,Retail Store,74.8,74.0,40.6
+257175,Retail Store,75.6,36.0,43.8
+118332,Retail Store,78.3,21.0,46.9
+163380,Retail Store,78.6,60.0,50.0
+121774,Retail Store,80.3,72.0,53.1
+251917,Retail Store,80.4,67.0,56.3
+119757,Retail Store,81.9,66.0,59.4
+118700,Retail Store,82.4,72.0,62.5
+119071,Retail Store,83.5,64.0,65.6
+118737,Retail Store,85.2,72.0,68.8
+172679,Retail Store,85.2,43.0,68.8
+127079,Retail Store,88.5,23.0,75.0
+119450,Retail Store,90.7,75.0,78.1
+121761,Retail Store,93.0,62.0,81.3
+119223,Retail Store,93.5,65.0,84.4
+119676,Retail Store,101.3,48.0,87.5
+132117,Retail Store,103.7,57.0,90.6
+252041,Retail Store,107.8,45.0,93.8
+133879,Retail Store,110.1,3.0,96.9
+119323,Retail Store,113.7,19.0,100.0
+112765,Senior Living Community,17.6,98.0,2.0
+175979,Senior Living Community,45.0,65.0,4.0
+252248,Senior Living Community,47.1,90.0,6.0
+172711,Senior Living Community,48.4,49.0,8.0
+117014,Senior Living Community,49.6,91.0,10.0
+101519,Senior Living Community,60.8,86.0,12.0
+255016,Senior Living Community,61.9,97.0,14.0
+254155,Senior Living Community,62.9,44.0,16.0
+175978,Senior Living Community,66.9,76.0,18.0
+160029,Senior Living Community,67.2,38.0,20.0
+260025,Senior Living Community,70.5,60.0,22.0
+253966,Senior Living Community,73.3,71.0,24.0
+102803,Senior Living Community,74.2,63.0,26.0
+116720,Senior Living Community,75.0,16.0,28.0
+101409,Senior Living Community,76.0,62.0,30.0
+260088,Senior Living Community,77.0,69.0,32.0
+116408,Senior Living Community,77.2,57.0,34.0
+118695,Senior Living Community,77.4,75.0,36.0
+116462,Senior Living Community,78.0,23.0,38.0
+260074,Senior Living Community,83.7,26.0,40.0
+117309,Senior Living Community,84.3,57.0,42.0
+102725,Senior Living Community,84.4,16.0,44.0
+119885,Senior Living Community,85.0,39.0,46.0
+159963,Senior Living Community,87.5,18.0,48.0
+119039,Senior Living Community,87.8,46.0,50.0
+165269,Senior Living Community,88.5,14.0,52.0
+102643,Senior Living Community,91.4,22.0,54.0
+131906,Senior Living Community,91.7,54.0,56.0
+172640,Senior Living Community,96.2,44.0,58.0
+115956,Senior Living Community,97.2,53.0,60.0
+251295,Senior Living Community,97.3,54.0,62.0
+102838,Senior Living Community,97.4,36.0,64.0
+175553,Senior Living Community,100.7,4.0,66.0
+132118,Senior Living Community,101.9,56.0,68.0
+252268,Senior Living Community,102.1,25.0,70.0
+252067,Senior Living Community,111.5,71.0,72.0
+172641,Senior Living Community,120.7,36.0,74.0
+256247,Senior Living Community,121.8,44.0,76.0
+252034,Senior Living Community,132.0,66.0,78.0
+134727,Senior Living Community,132.0,52.0,78.0
+251309,Senior Living Community,136.6,33.0,82.0
+256845,Senior Living Community,153.3,32.0,84.0
+120830,Senior Living Community,160.4,32.0,86.0
+156874,Senior Living Community,164.6,23.0,88.0
+149001,Senior Living Community,171.6,30.0,90.0
+135316,Senior Living Community,177.5,3.0,92.0
+254344,Senior Living Community,183.6,14.0,94.0
+131935,Senior Living Community,193.4,9.0,96.0
+129621,Senior Living Community,214.7,8.0,98.0
+173250,Senior Living Community,218.6,40.0,100.0
+175683,Supermarket/Grocery Store,108.3,86.0,2.6
+171924,Supermarket/Grocery Store,113.0,83.0,5.1
+117509,Supermarket/Grocery Store,140.8,98.0,7.7
+121093,Supermarket/Grocery Store,169.5,65.0,10.3
+119629,Supermarket/Grocery Store,175.8,64.0,12.8
+124019,Supermarket/Grocery Store,177.4,80.0,15.4
+251773,Supermarket/Grocery Store,180.6,73.0,17.9
+172725,Supermarket/Grocery Store,180.8,80.0,20.5
+173970,Supermarket/Grocery Store,187.5,72.0,23.1
+158724,Supermarket/Grocery Store,189.1,75.0,25.6
+122005,Supermarket/Grocery Store,198.0,78.0,28.2
+251315,Supermarket/Grocery Store,198.0,64.0,28.2
+119552,Supermarket/Grocery Store,204.6,67.0,33.3
+129303,Supermarket/Grocery Store,207.3,70.0,35.9
+119238,Supermarket/Grocery Store,212.1,75.0,38.5
+251316,Supermarket/Grocery Store,218.6,50.0,41.0
+251320,Supermarket/Grocery Store,223.8,65.0,43.6
+119758,Supermarket/Grocery Store,224.4,74.0,46.2
+125148,Supermarket/Grocery Store,229.8,46.0,48.7
+255002,Supermarket/Grocery Store,231.6,52.0,51.3
+122919,Supermarket/Grocery Store,239.4,67.0,53.8
+127031,Supermarket/Grocery Store,240.2,44.0,56.4
+175508,Supermarket/Grocery Store,240.7,67.0,59.0
+165353,Supermarket/Grocery Store,241.4,73.0,61.5
+251344,Supermarket/Grocery Store,243.4,53.0,64.1
+254977,Supermarket/Grocery Store,244.8,64.0,66.7
+251772,Supermarket/Grocery Store,245.6,54.0,69.2
+251310,Supermarket/Grocery Store,248.7,65.0,71.8
+120299,Supermarket/Grocery Store,251.3,69.0,74.4
+251318,Supermarket/Grocery Store,256.8,45.0,76.9
+175551,Supermarket/Grocery Store,258.4,48.0,79.5
+126126,Supermarket/Grocery Store,268.6,41.0,82.1
+174126,Supermarket/Grocery Store,292.5,25.0,84.6
+252112,Supermarket/Grocery Store,300.1,31.0,87.2
+120267,Supermarket/Grocery Store,301.1,34.0,89.7
+125235,Supermarket/Grocery Store,328.9,27.0,92.3
+119349,Supermarket/Grocery Store,343.1,22.0,94.9
+119987,Supermarket/Grocery Store,377.6,21.0,97.4
+132870,Supermarket/Grocery Store,402.1,31.0,100.0
+119799,Wholesale Club/Supercenter,45.4,94.0,14.3
+156609,Wholesale Club/Supercenter,46.4,88.0,28.6
+118872,Wholesale Club/Supercenter,51.7,89.0,42.9
+119914,Wholesale Club/Supercenter,55.9,90.0,57.1
+124308,Wholesale Club/Supercenter,106.6,33.0,71.4
+175954,Wholesale Club/Supercenter,114.7,39.0,85.7
+120218,Wholesale Club/Supercenter,122.4,17.0,100.0
+120010,Worship Facility,51.4,19.0,14.3
+173476,Worship Facility,51.4,54.0,14.3
+172128,Worship Facility,57.0,41.0,42.9
+172154,Worship Facility,59.6,21.0,57.1
+109191,Worship Facility,71.8,35.0,71.4
+254352,Worship Facility,85.9,14.0,85.7
+252049,Worship Facility,155.1,3.0,100.0
